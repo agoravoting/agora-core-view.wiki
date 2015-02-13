@@ -1,8 +1,14 @@
 See also: GSoc Instructions  
   
-security, scalability   
-  
-election orchestra substitute  
+Focus: security, scalability   
+#   Ideas
+### Your Own Idea
+### Project: Something you want to do
+**Brief explanation:** Explanation  
+**Expected results:**  
+**Knowledge Prerequisite:**  
+**Mentor:**  
+## election orchestra substitute  
 federated task queue  
 algs q cualquier autoridad sea directora, , hay condiciones de carrera  
 para recibir votos en cualquier autoridad?  
