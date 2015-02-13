@@ -24,7 +24,8 @@ sentry
 SIEM integration  
 email server  
 integrated nice backup system  
-### sel4 - end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
+### sel4
+end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
 ### use another mixnet  
 ### open hardware (FPGA etc)/software voting machine  
 ### security analysis and improvement of the whole source code  
