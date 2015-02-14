@@ -23,7 +23,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 **Knowledge Prerequisite:**  Knowledge of Python, understanding of communication protocols  
 **Difficulty**  Medium  
 **Mentor:**  Félix Robles  
-### improve verifiability / dispute-freeness  
+### IDEA: Improve verifiability / dispute-freeness  
 **Brief explanation:** There are a number of possible improvements to the present voting system. When a ballot is cast in the system, you can verify that your ballot is in the tally. You know whether your vote is being counted, but you cannot demonstrate it. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
 **Expected results:**  
 * votes signed by the ballotbox server, with external timestamp server signature  
@@ -35,7 +35,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript  
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  
-### nixOS  
+### IDEA: nixOS  
 **Brief explanation:**  
 **Expected results:**  
 **Dependencies**
@@ -48,7 +48,7 @@ sentry
 SIEM integration  
 email server  
 integrated nice backup system  
-### sel4
+### IDEA: sel4
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -56,28 +56,28 @@ integrated nice backup system
 **Difficulty**
 **Mentor:**  Félix Robles  
 end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
-### use another mixnet  
+### IDEA: use another mixnet  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  
-### open hardware (FPGA etc)/software voting machine  
+### IDEA: open hardware (FPGA etc)/software voting machine  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  
-### security analysis and improvement of the whole source code  
+### IDEA: security analysis and improvement of the whole source code  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  
-### all-our-ideas kind of voting  
+### IDEA: all-our-ideas kind of voting  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -86,7 +86,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Mentor:**  Félix Robles  
 pair-wise comparison  
 new options added on an on-going election  
-### mobile-app  
+### IDEA: mobile-app  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -94,14 +94,14 @@ new options added on an on-going election
 **Difficulty**
 **Mentor:**  Félix Robles  
 use current javascript app to put it in a packaged app  
-### improve usability  
+### IDEA: improve usability  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  
-### add more voting systems, add more authentication methods  
+### IDEA: add more voting systems, add more authentication methods  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -112,7 +112,7 @@ example list of voting systems in openstv repo
 example auth methods: dni, fnmt, multiple at once, etc  
 primaries candidates management  
 which would use the api but would be another repository to make things modular  
-### vote delegation support  
+### IDEA: vote delegation support  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
