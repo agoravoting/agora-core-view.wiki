@@ -73,11 +73,11 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Mentor:**  Félix Robles  
 
 ### IDEA: open hardware (FPGA etc)/software voting machine  
-**Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.
-**Expected results:** A voting machine using Agora Airgap as a library, a simple graphic interface, and an OpenRISC FPGA-based airgap computer.
-**Dependencies** [Agora Airgap](https://github.com/agoravoting/agora-airgap)
-**Knowledge Prerequisite:**  C++ language, probably python for the interface, GNU/Linux OS
-**Difficulty** Medium
+**Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
+**Expected results:** A voting machine using Agora Airgap as a library, a simple graphic interface, and an OpenRISC FPGA-based airgap computer.  
+**Dependencies** [Agora Airgap](https://github.com/agoravoting/agora-airgap)  
+**Knowledge Prerequisite:**  C++ language, probably python for the interface, GNU/Linux OS  
+**Difficulty** Medium  
 **Mentor:**  Félix Robles  
 
 ### IDEA: security analysis and improvement of the whole source code  
