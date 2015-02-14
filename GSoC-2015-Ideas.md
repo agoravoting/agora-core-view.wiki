@@ -128,7 +128,7 @@ primaries candidates management
 which would use the api but would be another repository to make things modular  
 
 ### IDEA: vote delegation support  
-**Brief explanation:**   
+**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
 **Dependencies**
 **Knowledge Prerequisite:**  
