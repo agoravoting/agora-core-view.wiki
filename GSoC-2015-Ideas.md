@@ -16,11 +16,11 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 [frestq github page](https://github.com/agoravoting/frestq)  
 ### IDEA: Election Orchestra substitute  
 **Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks. Search for algorithms that allow any authority to be the director of the orchestration. At the moment only one of the authorities receives the encrypted ballots, but this behavior could be modified so that any authority could receive the ballots.  
-**Dependencies**  [frestq](https://github.com/agoravoting/frestq) [Verificatum](https://github.com/agoravoting/verificatum)   
-**Expected results:**  An election orchestration software that allows any authority to be the director and allows every authority to receive ballots  
-**Knowledge Prerequisite:**  Knowledge of Python, understanding of communication protocols
-**Difficulty**  Medium
-**Mentor:**  Félix Robles
+**Dependencies**  [frestq](https://github.com/agoravoting/frestq), [Verificatum](https://github.com/agoravoting/verificatum)   
+**Expected results:**  An election orchestration software that allows any authority to be the director and allows every authority to receive ballots   
+**Knowledge Prerequisite:**  Knowledge of Python, understanding of communication protocols  
+**Difficulty**  Medium  
+**Mentor:**  Félix Robles  
 ### improve verifiability / dispute-freeness  
 sign votes by ballotbox server, with external timestamp server signature  
 sign votes by client with anonymous credential  
