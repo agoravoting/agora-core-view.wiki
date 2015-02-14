@@ -8,9 +8,9 @@ Focus: security, scalability
 **Knowledge Prerequisite:**  
 **Mentor:**  
 ### Election Orchestra
-This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and frestq for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net. 
+This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and frestq for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
 [Election Orchestra github page](https://github.com/agoravoting/election-orchestra)  
-[Verificatum github page](https://github.com/agoravoting/verificatum)
+[Verificatum github page](https://github.com/agoravoting/verificatum)  
 ### frestq  
 frestq implements a federated rest task queue. It allows the orchestration of tasks with different peers with no central coordination authority. It's developed in python with flask and sqlalchemy. It uses REST Message Queuing Protocol (RESTQP) for communication of tasks and updates between any two peers.  
 [frestq github page](https://github.com/agoravoting/frestq)  
