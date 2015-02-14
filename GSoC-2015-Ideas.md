@@ -65,9 +65,9 @@ integrated nice backup system
 end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
 
 ### IDEA: use another mixnet  
-**Brief explanation:**   
+**Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing mixnet implementation, like .  
 **Expected results:**  
-**Dependencies**
+**Dependencies** 
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  
