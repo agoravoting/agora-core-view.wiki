@@ -29,10 +29,10 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 * signed votes by the ballotbox server, with external timestamp server signature  
 * sign votes by the client with anonymous credential  
 * client credentials/votes revocation lists (signed by ballotbox server)  
-* auditable immutable log with a merkle tree
-**Dependencies**
-**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript
-**Difficulty** Hard
+* auditable immutable log with a merkle tree  
+**Dependencies**  
+**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript  
+**Difficulty** Hard  
 **Mentor:**  Félix Robles  
 ### nixOS  
 **Brief explanation:**  
