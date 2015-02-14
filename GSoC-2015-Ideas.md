@@ -26,10 +26,11 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 ### improve verifiability / dispute-freeness  
 **Brief explanation:** There are a number of possible improvements to the present voting system. When a ballot is cast in the system, you can verify that your ballot is in the tally. You know whether your vote is being counted, but you cannot demonstrate it. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them. 
 **Expected results:**  
-* signed votes by the ballotbox server, with external timestamp server signature  
-* sign votes by the client with anonymous credential  
+* votes signed by the ballotbox server, with external timestamp server signature  
+* votes signed by the client with anonymous credential  
 * client credentials/votes revocation lists (signed by ballotbox server)  
 * auditable immutable log with a merkle tree  
+
 **Dependencies**  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript  
 **Difficulty** Hard  
