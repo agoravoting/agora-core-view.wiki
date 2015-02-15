@@ -84,13 +84,13 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 ### Project: open hardware (FPGA etc)/software voting machine  
 **Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
 **Expected results:** A voting machine using Agora Airgap as a library, a simple graphic interface, and an OpenRISC FPGA-based airgap computer.  
-**Dependencies** [Agora Airgap](https://github.com/agoravoting/agora-airgap)  
+**Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap)  
 **Knowledge Prerequisite:**  C++ language, probably python for the interface, GNU/Linux OS  
 **Difficulty** Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: security analysis and improvement of the whole source code  
-**Brief explanation:**   
+**Brief explanation:**   and unit tests coverage 
 **Expected results:**  
 **Dependencies**  
 **Knowledge Prerequisite:**  
@@ -139,9 +139,8 @@ which would use the api but would be another repository to make things modular
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
-**Dependencies**  
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier), [agora-airgap](https://github.com/agoravoting/agora-airgap)  
 **Knowledge Prerequisite:**  
-**Difficulty**  
+**Difficulty**  Hard
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 implies plugins support  
-improve documentation and unit tests coverage  
