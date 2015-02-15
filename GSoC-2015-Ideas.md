@@ -129,6 +129,12 @@ use current javascript app to put it in a packaged app
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: primaries candidates management  
+**Brief explanation:**   
+**Expected results:**  
+**Dependencies**  
+**Knowledge Prerequisite:**  
+**Difficulty**
+**Mentor:**  
 which would use the api but would be another repository to make things modular  
 
 ### Project: vote delegation support  
