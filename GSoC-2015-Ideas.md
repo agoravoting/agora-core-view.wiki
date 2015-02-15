@@ -53,7 +53,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 ### Project: nixOS packages
 **Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
 **Expected results:** Nix packages of Agora Voting  
-**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), 
+**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box),  
 **Knowledge Prerequisite:** packaging systems basics, Linux, Ansible  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
