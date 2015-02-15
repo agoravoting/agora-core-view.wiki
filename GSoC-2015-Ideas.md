@@ -6,7 +6,7 @@ Focus: security, scalability
 ### Project: Something you want to do
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles (felrobelv AT gmail DOT com)  
@@ -32,7 +32,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 ### Project: Receive ballots from different servers
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
@@ -44,6 +44,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 * votes signed by the client with anonymous credential  
 * client credentials/votes revocation lists (signed by ballotbox server)  
 * auditable immutable log with a merkle tree  
+  
 **Dependencies**  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript  
 **Difficulty** Hard  
@@ -52,7 +53,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 ### Project: nixOS  
 **Brief explanation:**  
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
@@ -66,7 +67,7 @@ integrated nice backup system
 ### Project: sel4
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
 **Difficulty**
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
@@ -75,9 +76,9 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing mixnet implementation, like .  
 **Expected results:**  
-**Dependencies** 
+**Dependencies**   
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: open hardware (FPGA etc)/software voting machine  
@@ -91,17 +92,17 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 ### Project: security analysis and improvement of the whole source code  
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: all-our-ideas kind of voting  
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 pair-wise comparison  
 new options added on an on-going election  
@@ -109,26 +110,26 @@ new options added on an on-going election
 ### Project: mobile-app  
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 use current javascript app to put it in a packaged app  
 
 ### IDEA: improve usability  
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: add more voting systems, add more authentication methods  
 **Brief explanation:**   
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 example list of voting systems in openstv repo  
 example auth methods: dni, fnmt, multiple at once, etc  
@@ -138,9 +139,9 @@ which would use the api but would be another repository to make things modular
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
-**Dependencies**
+**Dependencies**  
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 implies plugins support  
 improve documentation and unit tests coverage  
