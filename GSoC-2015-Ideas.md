@@ -12,18 +12,14 @@ Focus: security, scalability
 **Mentor:**  
 
 ### Election Orchestra  
-This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and frestq for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
+This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
 [Election Orchestra github page](https://github.com/agoravoting/election-orchestra)  
-[Verificatum github page](https://github.com/agoravoting/verificatum)  
-
-### frestq  
-frestq implements a federated rest task queue. It allows the orchestration of tasks with different peers with no central coordination authority. It's developed in python with flask and sqlalchemy. It uses REST Message Queuing Protocol (RESTQP) for communication of tasks and updates between any two peers.  
-[frestq github page](https://github.com/agoravoting/frestq)  
+[verificatum github page](https://github.com/agoravoting/verificatum)  
 
 ### Project: Election Orchestra substitute  
 **Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
 **Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
-**Dependencies**  [Verificatum](https://github.com/agoravoting/verificatum)   
+**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
@@ -45,7 +41,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 * client credentials/votes revocation lists (signed by ballotbox server)  
 * auditable immutable log with a merkle tree  
   
-**Dependencies**  [Agora Elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [Election Orchestra](https://github.com/agoravoting/election-orchestra), [Agora Airgap](https://github.com/agoravoting/agora-airgap), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
+**Dependencies**  [agora elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
