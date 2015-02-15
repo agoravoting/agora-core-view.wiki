@@ -53,7 +53,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 ### Project: nixOS packages
 **Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
 **Expected results:** Nix packages of Agora Voting  
-**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box),  
+**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)
 **Knowledge Prerequisite:** packaging systems basics, Linux, Ansible  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
@@ -75,7 +75,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
-**Expected results:** Agora Voting using a mix-net different than Verificatum  
+**Expected results:** Agora Voting using a mix-net other than Verificatum  
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Java, Python, Javascript, understanding of public key cryptography infrastructure  
 **Difficulty** Hard  
@@ -108,7 +108,7 @@ pair-wise comparison
 new options added on an on-going election  
 
 ### Project: mobile-app  
-**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage can be turned easily into a mobile phone app.  
+**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create a mobile phone app.  
 **Expected results:**  A mobile app to vote.  
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Javascript  
@@ -128,7 +128,7 @@ use current javascript app to put it in a packaged app
 **Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
 **Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
 **Dependencies** [Authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Python, javascript  
+**Knowledge Prerequisite:** Python, Javascript  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
