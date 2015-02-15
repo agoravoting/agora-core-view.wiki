@@ -125,10 +125,10 @@ use current javascript app to put it in a packaged app
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: add more voting systems and authentication methods  
-**Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc
-**Expected results:**  New voting systems and/or authentication methods added to Agora Voting
-**Dependencies** [Authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results)
-**Knowledge Prerequisite:**  
+**Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
+**Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
+**Dependencies** [Authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Knowledge Prerequisite:** Python, javascript  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
