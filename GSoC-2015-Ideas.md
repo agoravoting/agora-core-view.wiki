@@ -45,7 +45,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 * client credentials/votes revocation lists (signed by ballotbox server)  
 * auditable immutable log with a merkle tree  
   
-**Dependencies**  [Agora Elections](https://github.com/agoravoting/agora_elections), [Agora Core View](https://github.com/agoravoting/agora-core-view), [Election Orchestra](https://github.com/agoravoting/election-orchestra), [Agora Airgap](https://github.com/agoravoting/agora-airgap), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
+**Dependencies**  [Agora Elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [Election Orchestra](https://github.com/agoravoting/election-orchestra), [Agora Airgap](https://github.com/agoravoting/agora-airgap), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
@@ -75,10 +75,10 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
-**Expected results:**  
+**Expected results:** Agora Voting using a mix-net different than Verificatum  
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Java, Python, Javascript, understanding of public key cryptography infrastructure  
-**Difficulty**  
+**Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: open hardware (FPGA etc)/software voting machine  
@@ -108,11 +108,11 @@ pair-wise comparison
 new options added on an on-going election  
 
 ### Project: mobile-app  
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**  
+**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage can be turned easily into a mobile phone app.  
+**Expected results:**  A mobile app to vote.  
+**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Knowledge Prerequisite:** Javascript  
+**Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 use current javascript app to put it in a packaged app  
 
@@ -139,8 +139,8 @@ which would use the api but would be another repository to make things modular
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier), [agora-airgap](https://github.com/agoravoting/agora-airgap)  
-**Knowledge Prerequisite:**  
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)
+**Knowledge Prerequisite:** Javascript, Python  
 **Difficulty**  Hard
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 implies plugins support  
