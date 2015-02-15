@@ -3,7 +3,7 @@ See also: GSoc Instructions
 Focus: security, scalability   
 
 #   Ideas
-### IDEA: Something you want to do
+### Project: Something you want to do
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -20,15 +20,17 @@ This software orchestrates the authorities servers to create election public-key
 frestq implements a federated rest task queue. It allows the orchestration of tasks with different peers with no central coordination authority. It's developed in python with flask and sqlalchemy. It uses REST Message Queuing Protocol (RESTQP) for communication of tasks and updates between any two peers.  
 [frestq github page](https://github.com/agoravoting/frestq)  
 
-### IDEA: Election Orchestra substitute  
-**Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks. Search for algorithms that allow any authority to be the director of the orchestration. At the moment only one of the authorities receives the encrypted ballots, but this behavior could be modified so that any authority could receive the ballots.  
-**Expected results:**  An election orchestration software that allows any authority to be the director and allows every authority to receive ballots   
-**Dependencies**  [frestq](https://github.com/agoravoting/frestq), [Verificatum](https://github.com/agoravoting/verificatum)   
-**Knowledge Prerequisite:**  Knowledge of Python, understanding of communication protocols  
+### Project: Election Orchestra substitute  
+**Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and that doesn't use frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
+**Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
+**Dependencies**  [Verificatum](https://github.com/agoravoting/verificatum)   
+**Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
 **Mentor:**  Félix Robles  
 
-### IDEA: Improve verifiability / dispute-freeness  
+
+### Project: 
+### Project: Improve verifiability / dispute-freeness  
 **Brief explanation:** There are a number of possible improvements to the present voting system. When a ballot is cast in the system, you can verify that your ballot is in the tally. You know whether your vote is being counted, but you cannot demonstrate it. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
 **Expected results:**  
 * votes signed by the ballotbox server, with external timestamp server signature  
@@ -41,7 +43,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  
 
-### IDEA: nixOS  
+### Project: nixOS  
 **Brief explanation:**  
 **Expected results:**  
 **Dependencies**
@@ -55,7 +57,7 @@ SIEM integration
 email server  
 integrated nice backup system 
  
-### IDEA: sel4
+### Project: sel4
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -64,7 +66,7 @@ integrated nice backup system
 **Mentor:**  Félix Robles  
 end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
 
-### IDEA: use another mixnet  
+### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing mixnet implementation, like .  
 **Expected results:**  
 **Dependencies** 
@@ -72,7 +74,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Difficulty**
 **Mentor:**  Félix Robles  
 
-### IDEA: open hardware (FPGA etc)/software voting machine  
+### Project: open hardware (FPGA etc)/software voting machine  
 **Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
 **Expected results:** A voting machine using Agora Airgap as a library, a simple graphic interface, and an OpenRISC FPGA-based airgap computer.  
 **Dependencies** [Agora Airgap](https://github.com/agoravoting/agora-airgap)  
@@ -80,7 +82,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Difficulty** Medium  
 **Mentor:**  Félix Robles  
 
-### IDEA: security analysis and improvement of the whole source code  
+### Project: security analysis and improvement of the whole source code  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -88,7 +90,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Difficulty**
 **Mentor:**  Félix Robles  
 
-### IDEA: all-our-ideas kind of voting  
+### Project: all-our-ideas kind of voting  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -98,7 +100,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 pair-wise comparison  
 new options added on an on-going election  
 
-### IDEA: mobile-app  
+### Project: mobile-app  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -115,7 +117,7 @@ use current javascript app to put it in a packaged app
 **Difficulty**
 **Mentor:**  Félix Robles  
 
-### IDEA: add more voting systems, add more authentication methods  
+### Project: add more voting systems, add more authentication methods  
 **Brief explanation:**   
 **Expected results:**  
 **Dependencies**
@@ -127,7 +129,7 @@ example auth methods: dni, fnmt, multiple at once, etc
 primaries candidates management  
 which would use the api but would be another repository to make things modular  
 
-### IDEA: vote delegation support  
+### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
 **Dependencies**
