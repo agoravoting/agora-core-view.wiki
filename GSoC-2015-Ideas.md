@@ -124,16 +124,15 @@ use current javascript app to put it in a packaged app
 **Difficulty**  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
-### Project: add more voting systems, add more authentication methods  
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
+### Project: add more voting systems and authentication methods  
+**Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc
+**Expected results:**  New voting systems and/or authentication methods added to Agora Voting
+**Dependencies** [Authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results)
 **Knowledge Prerequisite:**  
-**Difficulty**  
+**Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
-example list of voting systems in openstv repo  
-example auth methods: dni, fnmt, multiple at once, etc  
-primaries candidates management  
+
+### Project: primaries candidates management  
 which would use the api but would be another repository to make things modular  
 
 ### Project: vote delegation support  
