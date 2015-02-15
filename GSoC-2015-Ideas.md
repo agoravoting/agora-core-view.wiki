@@ -21,7 +21,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 [frestq github page](https://github.com/agoravoting/frestq)  
 
 ### Project: Election Orchestra substitute  
-**Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and that doesn't use frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
+**Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
 **Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
 **Dependencies**  [Verificatum](https://github.com/agoravoting/verificatum)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
@@ -38,7 +38,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: Improve verifiability / dispute-freeness  
-**Brief explanation:** There are a number of possible improvements to the present voting system. When a ballot is cast in the system, you can verify that your ballot is in the tally. You know whether your vote is being counted, but you cannot demonstrate it. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
+**Brief explanation:** After a ballot is cast in the ballot box, you can personally verify that your ballot is in the tally. But even if you can personally know that your vote is not in the tally, you cannot demonstrate it to other people. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
 **Expected results:**  
 * votes signed by the ballotbox server, with external timestamp server signature  
 * votes signed by the client with anonymous credential  
