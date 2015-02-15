@@ -45,8 +45,8 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 * client credentials/votes revocation lists (signed by ballotbox server)  
 * auditable immutable log with a merkle tree  
   
-**Dependencies**  
-**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript  
+**Dependencies**  [Agora Elections](https://github.com/agoravoting/agora_elections), [Agora Core View](https://github.com/agoravoting/agora-core-view), [Election Orchestra](https://github.com/agoravoting/election-orchestra), [Agora Airgap](https://github.com/agoravoting/agora-airgap) [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
+**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
