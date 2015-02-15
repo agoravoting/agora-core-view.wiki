@@ -9,9 +9,9 @@ Focus: security, scalability
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles (felrobelv AT gmail DOT com)  
 
-### Election Orchestra
+### Election Orchestra  
 This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and frestq for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
 [Election Orchestra github page](https://github.com/agoravoting/election-orchestra)  
 [Verificatum github page](https://github.com/agoravoting/verificatum)  
@@ -26,10 +26,17 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 **Dependencies**  [Verificatum](https://github.com/agoravoting/verificatum)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 
-### Project: 
+### Project: Receive ballots from different servers
+**Brief explanation:**   
+**Expected results:**  
+**Dependencies**
+**Knowledge Prerequisite:**  
+**Difficulty**
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+
 ### Project: Improve verifiability / dispute-freeness  
 **Brief explanation:** There are a number of possible improvements to the present voting system. When a ballot is cast in the system, you can verify that your ballot is in the tally. You know whether your vote is being counted, but you cannot demonstrate it. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
 **Expected results:**  
@@ -37,11 +44,10 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 * votes signed by the client with anonymous credential  
 * client credentials/votes revocation lists (signed by ballotbox server)  
 * auditable immutable log with a merkle tree  
-
 **Dependencies**  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript  
 **Difficulty** Hard  
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: nixOS  
 **Brief explanation:**  
@@ -49,7 +55,7 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 deterministic builds and packaging  
 more complete deployment  
 sentry  
@@ -63,7 +69,7 @@ integrated nice backup system
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
 
 ### Project: use another mixnet  
@@ -72,7 +78,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies** 
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: open hardware (FPGA etc)/software voting machine  
 **Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
@@ -80,7 +86,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies** [Agora Airgap](https://github.com/agoravoting/agora-airgap)  
 **Knowledge Prerequisite:**  C++ language, probably python for the interface, GNU/Linux OS  
 **Difficulty** Medium  
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: security analysis and improvement of the whole source code  
 **Brief explanation:**   
@@ -88,7 +94,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: all-our-ideas kind of voting  
 **Brief explanation:**   
@@ -96,7 +102,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 pair-wise comparison  
 new options added on an on-going election  
 
@@ -106,7 +112,7 @@ new options added on an on-going election
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 use current javascript app to put it in a packaged app  
 
 ### IDEA: improve usability  
@@ -115,7 +121,7 @@ use current javascript app to put it in a packaged app
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: add more voting systems, add more authentication methods  
 **Brief explanation:**   
@@ -123,7 +129,7 @@ use current javascript app to put it in a packaged app
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 example list of voting systems in openstv repo  
 example auth methods: dni, fnmt, multiple at once, etc  
 primaries candidates management  
@@ -135,6 +141,6 @@ which would use the api but would be another repository to make things modular
 **Dependencies**
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 implies plugins support  
 improve documentation and unit tests coverage  
