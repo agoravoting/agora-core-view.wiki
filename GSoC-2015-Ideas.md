@@ -90,7 +90,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: security analysis and improvement of the whole source code  
-**Brief explanation:**   and unit tests coverage 
+**Brief explanation:** and unit tests coverage  
 **Expected results:**  
 **Dependencies**  
 **Knowledge Prerequisite:**  
