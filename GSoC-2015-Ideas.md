@@ -9,7 +9,7 @@ Focus: security, scalability
 **Dependencies**  
 **Knowledge Prerequisite:**  
 **Difficulty**
-**Mentor:**  Félix Robles (felrobelv AT gmail DOT com)  
+**Mentor:**  
 
 ### Election Orchestra  
 This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and frestq for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
@@ -50,12 +50,12 @@ frestq implements a federated rest task queue. It allows the orchestration of ta
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
-### Project: nixOS  
-**Brief explanation:**  
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**
+### Project: nixOS packages
+**Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.
+**Expected results:** Nix packages of Agora Voting
+**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), 
+**Knowledge Prerequisite:** packaging systems basics, Linux, Ansible
+**Difficulty** Easy
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 deterministic builds and packaging  
 more complete deployment  
@@ -64,12 +64,12 @@ SIEM integration
 email server  
 integrated nice backup system 
  
-### Project: sel4
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
+### Project: seL4
+**Brief explanation:** agora-airgap is used both to create a ballot and to audit it. agora-verifier is used to verify the tally process. They are part of the tools used to provide an end-to-end verifiable voting system. Using seL4 operating system properties of formal software verification adds security to the forementioned end-to-end verifiable voting system.  
+**Expected results:** agora-airgap and/or agora-verifier verified running on seL4  
+**Dependencies** [agora-verifier](https://github.com/agoravoting/agora-verifier), [agora-airgap](https://github.com/agoravoting/agora-airgap)  
 **Knowledge Prerequisite:**  
-**Difficulty**
+**Difficulty** Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
 
