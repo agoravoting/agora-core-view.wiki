@@ -26,11 +26,11 @@ This software orchestrates the authorities servers to create election public-key
 
 
 ### Project: Receive ballots from different servers
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**
+**Brief explanation:** As of now only one server of agora-elections can receive the ballots for a given election. The idea is to implement a new version where different servers or authorities can collect the ballots. This project could be related to the "dispute-freeness" project because it could also be implemented with votes signed by the server and the client and with an auditable immutable log with a merkle tree.  
+**Expected results:** A distributed version of agora-elections that allows different servers to securely collect ballots.
+**Dependencies** [agora elections](https://github.com/agoravoting/agora_elections)    
+**Knowledge Prerequisite:** Understanding of public key cryptographic and communication systems, and Java/Scala or Python depending on implementation 
+**Difficulty**  Hard
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: Improve verifiability / dispute-freeness  
