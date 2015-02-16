@@ -85,20 +85,12 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Difficulty** Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
-### Project: security analysis and improvement of the whole source code  
-**Brief explanation:** and unit tests coverage  
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
-
 ### Project: all-our-ideas kind of voting  
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**  
+**Brief explanation:** Add a pair-wise comparison voting system, like in the [all-our-ideas](http://www.allourideas.org/) webpage. Both the backend and frontend would need to be modified, as well as the tally module.  
+**Expected results:** A pairwise voting system as an option in Agora Voting  
+**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [Agora Verifier](https://github.com/agoravoting/agora-verifier), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
+**Knowledge Prerequisite:** Scala, Javascript, Python  
+**Difficulty** Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 pair-wise comparison  
 new options added on an on-going election  
@@ -111,14 +103,6 @@ new options added on an on-going election
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 use current javascript app to put it in a packaged app  
-
-### IDEA: improve usability  
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: add more voting systems and authentication methods  
 **Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
