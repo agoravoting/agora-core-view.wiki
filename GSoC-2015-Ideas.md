@@ -124,7 +124,7 @@ which would use the api but would be another repository to make things modular
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Javascript, Python  
 **Difficulty**  Hard
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
