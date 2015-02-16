@@ -112,15 +112,6 @@ use current javascript app to put it in a packaged app
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
-### Project: primaries candidates management  
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**
-**Mentor:**  
-which would use the api but would be another repository to make things modular  
-
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
