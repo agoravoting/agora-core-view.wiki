@@ -1,6 +1,6 @@
 See also: GSoc Instructions  
 
-org id: agora-voting
+org id: agora-voting  
 org name: Agora Voting
   
 organization description:
@@ -86,7 +86,7 @@ This software is developed with Python.
 ### Project: nixOS packages
 **Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
 **Expected results:** Nix packages of Agora Voting  
-**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)
+**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)  
 **Knowledge Prerequisite:** packaging systems basics, Linux, Ansible  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
