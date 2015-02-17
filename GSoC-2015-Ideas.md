@@ -65,7 +65,7 @@ Focus: security, scalability
 **Dependencies** [agora elections](https://github.com/agoravoting/agora_elections)     
 **Knowledge Prerequisite:** Understanding of public key cryptographic and communication systems, and Java/Scala or Python depending on implementation   
 **Difficulty**  Hard  
-**Mentor:**   
+**Mentor:**   Daniel García (danigm AT agoravoting DOT com)
 
 ### Project: Improve verifiability / dispute-freeness  
 **Brief explanation:** After a ballot is cast in the ballot box, you can personally verify that your ballot is in the tally. But even if you can personally know that your vote is not in the tally, you cannot demonstrate it to other people. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
@@ -141,7 +141,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Javascript  
 **Difficulty** Easy  
-**Mentor:**  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com)
 use current javascript app to put it in a packaged app  
 
 ### Project: add more voting systems and authentication methods  
@@ -150,7 +150,7 @@ use current javascript app to put it in a packaged app
 **Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Python, Javascript  
 **Difficulty** Easy  
-**Mentor:**  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com)
 
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
@@ -158,5 +158,5 @@ use current javascript app to put it in a packaged app
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Javascript, Python  
 **Difficulty**  Hard  
-**Mentor:**  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com)
 implies plugins support  
