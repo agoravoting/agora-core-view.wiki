@@ -2,6 +2,35 @@ See also: GSoc Instructions
   
 Focus: security, scalability   
 
+# Software
+
+### authapi
+
+[authapi](https://github.com/agoravoting/authapi) is an isolated server-side component that provides authentication and authorization primitives. It's is completely decoupled from agora-core, and it's ignorant of concepts like "election", "vote" or "agora", even though its primarily developed with Agora voting use-case in mind. It can be used for other services, completely unrelated to elections. Authorization is provided using an Access Control Lists (ACLs) mechanism. 
+
+### agora-core-view  
+
+Agora-core-view contais the whole interface for agora v3, and it's developed with Javascript/AngularJS.
+
+### agora-elections
+
+[agora-elections](https://github.com/agoravoting/agora_elections) 
+
+### verificatum
+
+[verificatum](http://verificatum.org/) is an [open source](https://github.com/agoravoting/verificatum) library that implements a mix-net. This library was used in the 2013 Norwegian parliamentary election. Agora Voting currently uses this mix-net.
+
+### election-orchestra  
+This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
+[Election Orchestra github page](https://github.com/agoravoting/election-orchestra)  
+[verificatum github page](https://github.com/agoravoting/verificatum)  
+
+### agora-results
+
+### agora-airgap
+
+### agora-verifier
+
 #   Ideas
 ### Project: Something you want to do
 **Brief explanation:**   
@@ -11,18 +40,13 @@ Focus: security, scalability
 **Difficulty**
 **Mentor:**  
 
-### Election Orchestra  
-This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
-[Election Orchestra github page](https://github.com/agoravoting/election-orchestra)  
-[verificatum github page](https://github.com/agoravoting/verificatum)  
-
 ### Project: Election Orchestra substitute  
 **Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
 **Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
 **Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+**Mentor:**  
 
 
 ### Project: Receive ballots from different servers  
@@ -31,7 +55,7 @@ This software orchestrates the authorities servers to create election public-key
 **Dependencies** [agora elections](https://github.com/agoravoting/agora_elections)     
 **Knowledge Prerequisite:** Understanding of public key cryptographic and communication systems, and Java/Scala or Python depending on implementation   
 **Difficulty**  Hard  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+**Mentor:**   
 
 ### Project: Improve verifiability / dispute-freeness  
 **Brief explanation:** After a ballot is cast in the ballot box, you can personally verify that your ballot is in the tally. But even if you can personally know that your vote is not in the tally, you cannot demonstrate it to other people. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
@@ -44,7 +68,7 @@ This software orchestrates the authorities servers to create election public-key
 **Dependencies**  [agora elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
 **Difficulty** Hard  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+**Mentor:**  
 
 ### Project: nixOS packages
 **Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
@@ -72,7 +96,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
 **Expected results:** Agora Voting using a mix-net other than Verificatum  
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Java, Python, Javascript, understanding of public key cryptography infrastructure  
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
@@ -91,7 +115,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [Agora Verifier](https://github.com/agoravoting/agora-verifier), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
 **Knowledge Prerequisite:** Scala, Javascript, Python  
 **Difficulty** Medium  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+**Mentor:**   
 pair-wise comparison  
 new options added on an on-going election  
 
@@ -101,22 +125,22 @@ new options added on an on-going election
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Javascript  
 **Difficulty** Easy  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+**Mentor:**  
 use current javascript app to put it in a packaged app  
 
 ### Project: add more voting systems and authentication methods  
 **Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
 **Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
-**Dependencies** [Authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Python, Javascript  
 **Difficulty** Easy  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+**Mentor:**  
 
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [Authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Javascript, Python  
 **Difficulty**  Hard
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+**Mentor:**  
 implies plugins support  
