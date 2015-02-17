@@ -7,31 +7,51 @@ organization description:
 
 Agora Voting is a project aim to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2014 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The largest voting held with Agora Voting saw more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.
 
-tags: agora-voting, security, democracy, electronic voting
+tags: agora-voting, security, democracy, electronic voting  
 
-main license: GPLv2
+main license: GPLv2  
 
-Main mailing list: 
+Main mailing list:  
 
-https://groups.google.com/forum/#!forum/agora-voting
+https://groups.google.com/forum/#!forum/agora-voting   
 
-org website
+org website   
 
-http://agoravoting.org/
+http://agoravoting.org/  
 
-Link to a web page describing your organization's public IRC channel:
+Link to a web page describing your organization's public IRC channel:  
 
-Feed URL:
+Feed URL:  
 
-Twitter URL: https://twitter.com/agoravoting
+Twitter URL: https://twitter.com/agoravoting  
 
-Google+ URL:
+Google+ URL:  
 
-Blog page: https://blog.agoravoting.org/
+Blog page: https://blog.agoravoting.org/  
 
-Facebook URL: https://www.facebook.com/AgoraVoting
+Facebook URL: https://www.facebook.com/AgoraVoting  
 
-# Software
+# Guidelines for students  
+
+These ideas were contributed by our developers and users. They are sometimes vague or incomplete. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
+
+Being accepted as a Google Summer of Code student is quite competitive. Accepted students typically have thoroughly researched the technologies of their proposed project and have been contact with potential mentors. Simply copying and pasting an idea here will not work. On the other hand, creating a completely new idea without first consulting potential mentors is unlikely to work out.
+
+If there is no specific contact given you can ask questions on the Agora Voting [mailing list agora-voting@googlegroups.com](https://groups.google.com/forum/#!forum/agora-voting) or the [IRC Channel](https://github.com/agoravoting/agora-core-view/wiki/Agora-Voting-IRC-Channel)
+
+# Adding a Proposal
+
+Follow the template of other proposals!  
+
+### Project: Something you want to do
+**Brief explanation:**   
+**Expected results:**  
+**Dependencies**  
+**Knowledge Prerequisite:**  
+**Difficulty**
+**Mentor:**  
+
+# Software  
 
 ### authapi
 
@@ -75,13 +95,6 @@ This software is developed with Python.
 [agora-verifier](https://github.com/agoravoting/agora-verifier) performs tally and cryptographic verification of the election process, including key generation, shuffling and joint-decryption, using the verificatum library. It is developed with Scala.
 
 #   Ideas
-### Project: Something you want to do
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**
-**Mentor:**  
 
 ### Project: nixOS packages
 **Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
