@@ -120,7 +120,7 @@ use current javascript app to put it in a packaged app
 **Dependencies** [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
 **Knowledge Prerequisite:** Python, Javascript  
 **Difficulty** Easy  
-**Mentor:**  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
 ### Project: Election Orchestra substitute  
 **Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
@@ -128,7 +128,7 @@ use current javascript app to put it in a packaged app
 **Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
-**Mentor:**  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
  
 ### Project: seL4
 **Brief explanation:** agora-airgap is used both to create a ballot and to audit it. agora-verifier is used to verify the tally process. They are part of the tools used to provide an end-to-end verifiable voting system. Using seL4 operating system properties of formal software verification adds security to the forementioned end-to-end verifiable voting system.  
@@ -161,7 +161,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [Agora Verifier](https://github.com/agoravoting/agora-verifier), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
 **Knowledge Prerequisite:** Scala, Javascript, Python  
 **Difficulty** Medium  
-**Mentor:**   
+**Mentor:**   Félix Robles  (felrobelv AT gmail DOT com)   
 
 
 ### Project: Receive ballots from different servers  
@@ -183,7 +183,7 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Dependencies**  [agora elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
 **Difficulty** Hard  
-**Mentor:**  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
