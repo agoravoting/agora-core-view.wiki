@@ -33,11 +33,11 @@ Facebook URL: https://www.facebook.com/AgoraVoting
 
 # Guidelines for students  
 
-These ideas were contributed by our developers and users. They are sometimes vague or incomplete. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
+These ideas were contributed by our developers and users. They are sometimes vague or incomplete. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at. You can learn more on how to participate on Google Summer of code on the [GSoC Instructions](https://github.com/agoravoting/agora-core-view/wiki/GSoc-Instructions) wiki page.
 
-Being accepted as a Google Summer of Code student is quite competitive. Accepted students typically have thoroughly researched the technologies of their proposed project and have been contact with potential mentors. Simply copying and pasting an idea here will not work. On the other hand, creating a completely new idea without first consulting potential mentors is unlikely to work out.
+Being accepted as a Google Summer of Code student is quite competitive. Accepted students typically have  researched the technologies of their proposed project and have been contact with potential mentors. Simply copying and pasting an idea here will not work. On the other hand, creating a completely new idea without first consulting potential mentors is unlikely to work out.
 
-If there is no specific contact given you can ask questions on the Agora Voting [mailing list agora-voting@googlegroups.com](https://groups.google.com/forum/#!forum/agora-voting) or the [IRC Channel](https://github.com/agoravoting/agora-core-view/wiki/Agora-Voting-IRC-Channel)
+If there is no specific contact given you can ask questions on the Agora Voting [mailing list agora-voting@googlegroups.com](https://groups.google.com/forum/#!forum/agora-voting) or the [IRC Channel](https://github.com/agoravoting/agora-core-view/wiki/Agora-Voting-IRC-Channel).
 
 # Adding a Proposal
 
