@@ -1,14 +1,15 @@
 #Getting Started with IRC
-Sometimes people will tell you that they can help you more if you visit an IRC channel. If you've never done it before, that sounds scary, but it's easy to set up. You can do it from Windows, Linux, Mac OS and virtually any operating system.
+Sometimes people will tell you that they can help you more if you visit an IRC channel. If you've never done it before, that sounds scary, but it's easy to set up. You can do it from Windows, Linux, Mac OS and almost any operating system.
 
 #The Freenode IRC-Channel
 
 You can find Agora Voting users and developers in the [freenode](http://www.freenode.net/) IRC Network [#agoravoting](irc://chat.freenode.net/agoravoting).
 
 #Chat in a Browser
-One of the best ways to get questions answered is to ask them to other users. This is what IRC (internet relay chat) is about. While participating you can ask and at the same time you are encouraged to answer other users' questions when you are able to. To join a KDE chat,
 
-* point your browser to http://webchat.freenode.net
+One of the best ways to get questions answered is to ask them to other users. This is what IRC (internet relay chat) is about. While participating you can ask and at the same time you are encouraged to answer other users' questions when you are able to. To join the Agora Voting chat,
+
+* point your browser to [http://webchat.freenode.net](http://webchat.freenode.net)
 * decide for a nickname for yourself and enter it
 * as channel, enter #agoravoting
 * enter the text that is shown graphically (it is a captcha to keep away spammers)
