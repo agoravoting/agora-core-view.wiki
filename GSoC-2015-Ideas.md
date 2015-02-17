@@ -5,7 +5,7 @@ org name: Agora Voting
   
 organization description:
 
-Agora Voting is a project aim to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2014 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The biggest voting in 2014 had more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.
+Agora Voting is a project aim to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2014 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The largest voting held with Agora Voting saw more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.
 
 tags: agora-voting, security, democracy, electronic voting
 
@@ -43,7 +43,7 @@ Facebook URL: https://www.facebook.com/AgoraVoting
 
 ### agora-elections
 
-[agora-elections](https://github.com/agoravoting/agora_elections) creates a server that acts as a ballot box, collecting the encrypted ballots.
+[agora-elections](https://github.com/agoravoting/agora_elections) creates a server that acts as a ballot box, collecting the encrypted ballots. It is also used to create elections, end them, start the tally process and publish the results.
 
 ### verificatum
 
@@ -79,13 +79,19 @@ Facebook URL: https://www.facebook.com/AgoraVoting
 **Difficulty**
 **Mentor:**  
 
-### Project: new options added on an on-going election  
-**Brief explanation:**   
-**Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty** Easy
-**Mentor:**  
+### Project: nixOS packages
+**Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
+**Expected results:** Nix packages of Agora Voting  
+**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)
+**Knowledge Prerequisite:** packaging systems basics, Linux, Ansible  
+**Difficulty** Easy  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
+deterministic builds and packaging  
+more complete deployment  
+sentry  
+SIEM integration  
+email server  
+integrated nice backup system 
 
 ### Project: mobile-app  
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create a mobile phone app.  
@@ -104,19 +110,13 @@ use current javascript app to put it in a packaged app
 **Difficulty** Easy  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 
-### Project: nixOS packages
-**Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
-**Expected results:** Nix packages of Agora Voting  
-**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)
-**Knowledge Prerequisite:** packaging systems basics, Linux, Ansible  
+### Project: new options added on an on-going election  
+**Brief explanation:** Sometimes a new voting option needs to be added on an on-going election. The idea is to implement an interface to make this option easier.  
+**Expected results:** The possibility to add a new voting option on an on-going election through an interface.  
+**Dependencies** [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
+**Knowledge Prerequisite:** Python, Javascript  
 **Difficulty** Easy  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
-deterministic builds and packaging  
-more complete deployment  
-sentry  
-SIEM integration  
-email server  
-integrated nice backup system 
+**Mentor:**  
 
 ### Project: Election Orchestra substitute  
 **Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
