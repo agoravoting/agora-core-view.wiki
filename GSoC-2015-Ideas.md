@@ -18,10 +18,11 @@ Focus: security, scalability
 
 ### verificatum
 
-[verificatum](http://verificatum.org/) is an [open source](https://github.com/agoravoting/verificatum) library that implements a mix-net. This library was used in the 2013 Norwegian parliamentary election. Agora Voting currently uses this mix-net.
+[verificatum](http://verificatum.org/) is an [open source](https://github.com/agoravoting/verificatum) library that implements a [mix-net](http://en.wikipedia.org/wiki/Mix_network). This library was used in the 2013 Norwegian parliamentary election. Agora Voting currently uses this mix-net.
 
 ### election-orchestra  
-[election-orchestra](https://github.com/agoravoting/election-orchestra) orchestrates the authorities servers to create election public-keys and performs the tallying using [verificatum](https://github.com/agoravoting/verificatum)  for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
+
+[election-orchestra](https://github.com/agoravoting/election-orchestra) orchestrates the authorities servers to create election public-keys and performs the tallying using [verificatum](https://github.com/agoravoting/verificatum) for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks.
 
 ### agora-results
 
@@ -37,6 +38,8 @@ Focus: security, scalability
 [agora-airgap](https://github.com/agoravoting/agora-airgap) allows you to audit a spoiled ballot from Agora Voting. It implements the 'cast or cancel' procedure described on the paper ["Ballot Casting Assurance via Voter-Initiated Poll Station Auditing"](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) by Josh Benaloh. It also contains a tool to encrypt the vote within the command line, so that you can create the ballot inside an airgap computer.
 
 ### agora-verifier
+
+[agora-verifier](https://github.com/agoravoting/agora-verifier) performs tally and cryptographic verification of the election process, including key generation, shuffling and joint-decryption, using the verificatum library.
 
 #   Ideas
 ### Project: Something you want to do
