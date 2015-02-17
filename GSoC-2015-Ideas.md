@@ -141,6 +141,6 @@ use current javascript app to put it in a packaged app
 **Expected results:**  
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Javascript, Python  
-**Difficulty**  Hard
+**Difficulty**  Hard  
 **Mentor:**  
 implies plugins support  
