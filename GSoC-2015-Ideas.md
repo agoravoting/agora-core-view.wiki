@@ -53,6 +53,8 @@ Follow the template of other proposals!
 
 # Software  
 
+This is a list of important software modules of Agora Voting.  
+
 ### authapi
 
 The [authapi](https://github.com/agoravoting/authapi)  is an isolated server-side component that provides authentication and authorization primitives. It's is completely decoupled from agora-core, and it's ignorant of concepts like "election", "vote" or "agora", even though its primarily developed with Agora voting use-case in mind. It can be used for other services, completely unrelated to elections. Authorization is provided using an Access Control Lists (ACLs) mechanism. The technology behind the AuthApi is python3+django
@@ -63,9 +65,7 @@ The [authapi](https://github.com/agoravoting/authapi)  is an isolated server-sid
 
 ### agora-elections
 
-[agora-elections](https://github.com/agoravoting/agora_elections) creates a server that acts as a ballot box, collecting the encrypted ballots. It is also used to create elections, end them, start the tally process and publish the results.
-
-[agora-elections](https://github.com/agoravoting/agora_elections)  is the ballot box, receives encrypted votes from agora-core-view and stores. agora-elections is also used to create and start elections, tally calling to the director Authority and publishing the results. agora-elections is written in Scala
+[agora-elections](https://github.com/agoravoting/agora_elections)  is the ballot box, receives encrypted votes from agora-core-view and stores. agora-elections is also used to create and start elections, tally calling to the director Authority and publishing the results. agora-elections is written in Scala.
 
 ### verificatum
 
