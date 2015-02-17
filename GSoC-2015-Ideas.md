@@ -10,7 +10,7 @@ Focus: security, scalability
 
 ### agora-core-view  
 
-Agora-core-view contais the whole interface for agora v3, and it's developed with Javascript/AngularJS.
+[agora-core-view](https://github.com/agoravoting/agora-core-view) contais the whole interface for agora v3, and it's developed with Javascript/AngularJS.
 
 ### agora-elections
 
@@ -25,8 +25,16 @@ Agora-core-view contais the whole interface for agora v3, and it's developed wit
 
 ### agora-results
 
+[agora-results](https://github.com/agoravoting/agora-results) processes a tally and given a pipeline it modifies the results. This is useful for example to post-process a tally to:
+
+* resolve tie-breaks (there can be many different algorithms to do that)
+* apply egalitarian criteria for men and women (sometimes this is even legaly mandated)
+* sort the winners of stv (which by default doesn't sort winners, just elect them)
+* other complex post-processing, like using the result of question 1 to select the first winner and then using the results of question 2 to sort the rest of the winners
+
 ### agora-airgap
 
+[agora-airgap](https://github.com/agoravoting/agora-airgap) allows you to audit a spoiled ballot from Agora Voting. It implements the 'cast or cancel' procedure described on the paper ["Ballot Casting Assurance via Voter-Initiated Poll Station Auditing"](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) by Josh Benaloh. It also contains a tool to encrypt the vote within the command line, so that you can create the ballot inside an airgap computer.
 
 ### agora-verifier
 
