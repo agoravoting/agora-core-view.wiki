@@ -19,7 +19,9 @@ org website
 
 http://agoravoting.org/  
 
-Link to a web page describing your organization's public IRC channel:  
+public IRC channel:   
+
+https://github.com/agoravoting/agora-core-view/wiki/Agora-Voting-IRC-Channel  
 
 Feed URL:  
 
