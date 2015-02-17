@@ -14,7 +14,7 @@ Focus: security, scalability
 
 ### agora-elections
 
-[agora-elections](https://github.com/agoravoting/agora_elections) 
+[agora-elections](https://github.com/agoravoting/agora_elections) creates a server that acts as a ballot box, collecting the encrypted ballots.
 
 ### verificatum
 
