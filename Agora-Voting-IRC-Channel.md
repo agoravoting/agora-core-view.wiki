@@ -16,6 +16,6 @@ One of the best ways to get questions answered is to ask them to other users. Th
 * click on Connect
 You will get a chance to talk with all other participants on the channel #agoravoting.
 
-# Simple rules
+# Simple IRC rules
 
 You can use any other language but it's nice to use English as many people understand it. You are welcome to ask any question. Treat people as you would like to be treated and don't use too many swearwords!
