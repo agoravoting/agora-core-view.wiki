@@ -1,33 +1,33 @@
 See also: GSoc Instructions  
 
-org id: agora-voting  
-org name: Agora Voting  
+org id: agora-voting
+org name: Agora Voting
   
-organization description:  
+organization description:
 
-Agora Voting is a project aim to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2014 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The largest voting held with Agora Voting saw more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.  
+Agora Voting is a project aim to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2014 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The largest voting held with Agora Voting saw more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.
 
-tags: agora-voting, security, democracy, electronic voting  
+tags: agora-voting, security, democracy, electronic voting
 
-main license: GPLv2  
+main license: GPLv2
 
-Main mailing list:   
+Main mailing list: 
 
-https://groups.google.com/forum/#!forum/agora-voting  
+https://groups.google.com/forum/#!forum/agora-voting
 
-org website  
+org website
 
-http://agoravoting.org/  
+http://agoravoting.org/
 
 Link to a web page describing your organization's public IRC channel:
 
-Feed URL:  
+Feed URL:
 
-Twitter URL: https://twitter.com/agoravoting  
+Twitter URL: https://twitter.com/agoravoting
 
-Google+ URL:  
+Google+ URL:
 
-Blog page: https://blog.agoravoting.org/  
+Blog page: https://blog.agoravoting.org/
 
 Facebook URL: https://www.facebook.com/AgoraVoting
 
@@ -35,23 +35,25 @@ Facebook URL: https://www.facebook.com/AgoraVoting
 
 ### authapi
 
-[authapi](https://github.com/agoravoting/authapi) is an isolated server-side component that provides authentication and authorization primitives. It's is completely decoupled from agora-core, and it's ignorant of concepts like "election", "vote" or "agora", even though its primarily developed with Agora voting use-case in mind. It can be used for other services, completely unrelated to elections. Authorization is provided using an Access Control Lists (ACLs) mechanism. 
+The [authapi](https://github.com/agoravoting/authapi)  is an isolated server-side component that provides authentication and authorization primitives. It's is completely decoupled from agora-core, and it's ignorant of concepts like "election", "vote" or "agora", even though its primarily developed with Agora voting use-case in mind. It can be used for other services, completely unrelated to elections. Authorization is provided using an Access Control Lists (ACLs) mechanism. The technology behind the AuthApi is python3+django
 
 ### agora-core-view  
 
-[agora-core-view](https://github.com/agoravoting/agora-core-view) contais the whole interface for agora v3, and it's developed with Javascript/AngularJS.
+[agora-core-view](https://github.com/agoravoting/agora-core-view) contais the whole interface for agora v3, and it's developed with Javascript/AngularJS. 
 
 ### agora-elections
 
 [agora-elections](https://github.com/agoravoting/agora_elections) creates a server that acts as a ballot box, collecting the encrypted ballots. It is also used to create elections, end them, start the tally process and publish the results.
 
+[agora-elections](https://github.com/agoravoting/agora_elections)  is the ballot box, receives encrypted votes from agora-core-view and stores. agora-elections is also used to create and start elections, tally calling to the director Authority and publishing the results. agora-elections is written in Scala
+
 ### verificatum
 
-[verificatum](http://verificatum.org/) is an [open source](https://github.com/agoravoting/verificatum) library that implements a [mix-net](http://en.wikipedia.org/wiki/Mix_network). This library was used in the 2013 Norwegian parliamentary election. Agora Voting currently uses this mix-net.
+[verificatum](http://verificatum.org/) is the mathematical part, it's written in Java by the cryptographer Douglas Wikström and does the voting tally and all criptographic stuff. verificatum is an [open source](https://github.com/agoravoting/verificatum) library that implements a [mix-net](http://en.wikipedia.org/wiki/Mix_network). This library was used in the 2013 Norwegian parliamentary election. Agora Voting currently uses this mix-net.
 
 ### election-orchestra  
 
-[election-orchestra](https://github.com/agoravoting/election-orchestra) orchestrates the authorities servers to create election public-keys and performs the tallying using [verificatum](https://github.com/agoravoting/verificatum) for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks.
+[election-orchestra](https://github.com/agoravoting/election-orchestra) orchestrates the authorities servers to create election public-keys and performs the tallying using [verificatum](https://github.com/agoravoting/verificatum) for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks. election-orchestra is developed with Python.
 
 ### agora-results
 
@@ -62,13 +64,15 @@ Facebook URL: https://www.facebook.com/AgoraVoting
 * sort the winners of stv (which by default doesn't sort winners, just elect them)
 * other complex post-processing, like using the result of question 1 to select the first winner and then using the results of question 2 to sort the rest of the winners
 
+This software is developed with Python.
+
 ### agora-airgap
 
-[agora-airgap](https://github.com/agoravoting/agora-airgap) allows you to audit a spoiled ballot from Agora Voting. It implements the 'cast or cancel' procedure described on the paper ["Ballot Casting Assurance via Voter-Initiated Poll Station Auditing"](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) by Josh Benaloh. It also contains a tool to encrypt the vote within the command line, so that you can create the ballot inside an airgap computer.
+[agora-airgap](https://github.com/agoravoting/agora-airgap) allows you to audit a spoiled ballot from Agora Voting. It implements the 'cast or cancel' procedure described on the paper ["Ballot Casting Assurance via Voter-Initiated Poll Station Auditing"](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) by Josh Benaloh. It also contains a tool to encrypt the vote within the command line, so that you can create the ballot inside an airgap computer. It is developed with C++.
 
 ### agora-verifier
 
-[agora-verifier](https://github.com/agoravoting/agora-verifier) performs tally and cryptographic verification of the election process, including key generation, shuffling and joint-decryption, using the verificatum library.
+[agora-verifier](https://github.com/agoravoting/agora-verifier) performs tally and cryptographic verification of the election process, including key generation, shuffling and joint-decryption, using the verificatum library. It is developed with Scala.
 
 #   Ideas
 ### Project: Something you want to do
