@@ -50,35 +50,30 @@ Focus: security, scalability
 **Difficulty**
 **Mentor:**  
 
-### Project: Election Orchestra substitute  
-**Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
-**Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
-**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
-**Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
-**Difficulty**  Medium  
-**Mentor:**  
-
-
-### Project: Receive ballots from different servers  
-**Brief explanation:** As of now only one server of agora-elections can receive the ballots for a given election. The idea is to implement a new version where different servers or authorities can collect the ballots. This project could be related to the "dispute-freeness" project because it could also be implemented with votes signed by the server and the client and with an auditable immutable log with a merkle tree.    
-**Expected results:** A distributed version of agora-elections that allows different servers to securely collect ballots.  
-**Dependencies** [agora elections](https://github.com/agoravoting/agora_elections)     
-**Knowledge Prerequisite:** Understanding of public key cryptographic and communication systems, and Java/Scala or Python depending on implementation   
-**Difficulty**  Hard  
-**Mentor:**   Daniel García (danigm AT agoravoting DOT com)
-
-### Project: Improve verifiability / dispute-freeness  
-**Brief explanation:** After a ballot is cast in the ballot box, you can personally verify that your ballot is in the tally. But even if you can personally know that your vote is not in the tally, you cannot demonstrate it to other people. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
+### Project: new options added on an on-going election  
+**Brief explanation:**   
 **Expected results:**  
-* votes signed by the ballotbox server, with external timestamp server signature  
-* votes signed by the client with anonymous credential  
-* client credentials/votes revocation lists (signed by ballotbox server)  
-* auditable immutable log with a merkle tree  
-  
-**Dependencies**  [agora elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
-**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
-**Difficulty** Hard  
+**Dependencies**  
+**Knowledge Prerequisite:**  
+**Difficulty** Easy
 **Mentor:**  
+
+### Project: mobile-app  
+**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create a mobile phone app.  
+**Expected results:**  A mobile app to vote.  
+**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Knowledge Prerequisite:** Javascript  
+**Difficulty** Easy  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
+use current javascript app to put it in a packaged app  
+
+### Project: add more voting systems and authentication methods  
+**Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
+**Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
+**Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Knowledge Prerequisite:** Python, Javascript  
+**Difficulty** Easy  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 
 ### Project: nixOS packages
 **Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
@@ -93,6 +88,14 @@ sentry
 SIEM integration  
 email server  
 integrated nice backup system 
+
+### Project: Election Orchestra substitute  
+**Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
+**Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
+**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
+**Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
+**Difficulty**  Medium  
+**Mentor:**  
  
 ### Project: seL4
 **Brief explanation:** agora-airgap is used both to create a ballot and to audit it. agora-verifier is used to verify the tally process. They are part of the tools used to provide an end-to-end verifiable voting system. Using seL4 operating system properties of formal software verification adds security to the forementioned end-to-end verifiable voting system.  
@@ -127,30 +130,27 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Difficulty** Medium  
 **Mentor:**   
 
-### Project: new options added on an on-going election  
-**Brief explanation:**   
+
+### Project: Receive ballots from different servers  
+**Brief explanation:** As of now only one server of agora-elections can receive the ballots for a given election. The idea is to implement a new version where different servers or authorities can collect the ballots. This project could be related to the "dispute-freeness" project because it could also be implemented with votes signed by the server and the client and with an auditable immutable log with a merkle tree.    
+**Expected results:** A distributed version of agora-elections that allows different servers to securely collect ballots.  
+**Dependencies** [agora elections](https://github.com/agoravoting/agora_elections)     
+**Knowledge Prerequisite:** Understanding of public key cryptographic and communication systems, and Java/Scala or Python depending on implementation   
+**Difficulty**  Hard  
+**Mentor:**   Daniel García (danigm AT agoravoting DOT com)  
+
+### Project: Improve verifiability / dispute-freeness  
+**Brief explanation:** After a ballot is cast in the ballot box, you can personally verify that your ballot is in the tally. But even if you can personally know that your vote is not in the tally, you cannot demonstrate it to other people. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
 **Expected results:**  
-**Dependencies**  
-**Knowledge Prerequisite:**  
-**Difficulty**
+* votes signed by the ballotbox server, with external timestamp server signature  
+* votes signed by the client with anonymous credential  
+* client credentials/votes revocation lists (signed by ballotbox server)  
+* auditable immutable log with a merkle tree  
+  
+**Dependencies**  [agora elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
+**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
+**Difficulty** Hard  
 **Mentor:**  
-
-### Project: mobile-app  
-**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create a mobile phone app.  
-**Expected results:**  A mobile app to vote.  
-**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Javascript  
-**Difficulty** Easy  
-**Mentor:**  Daniel García (danigm AT agoravoting DOT com)
-use current javascript app to put it in a packaged app  
-
-### Project: add more voting systems and authentication methods  
-**Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
-**Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
-**Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Python, Javascript  
-**Difficulty** Easy  
-**Mentor:**  Daniel García (danigm AT agoravoting DOT com)
 
 ### Project: vote delegation support  
 **Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
@@ -158,5 +158,5 @@ use current javascript app to put it in a packaged app
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Javascript, Python  
 **Difficulty**  Hard  
-**Mentor:**  Daniel García (danigm AT agoravoting DOT com)
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 implies plugins support  
