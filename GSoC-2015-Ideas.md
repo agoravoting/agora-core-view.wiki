@@ -1,33 +1,33 @@
 See also: GSoc Instructions  
 
-org id: agora-voting
-org name: Agora Voting
+org id: agora-voting  
+org name: Agora Voting  
   
-organization description:
+organization description:  
 
-Agora Voting is a project aim to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2014 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The largest voting held with Agora Voting saw more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.
+Agora Voting is a project aim to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2014 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The largest voting held with Agora Voting saw more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.  
 
-tags: agora-voting, security, democracy, electronic voting
+tags: agora-voting, security, democracy, electronic voting  
 
-main license: GPLv2
+main license: GPLv2  
 
-Main mailing list: 
+Main mailing list:   
 
-https://groups.google.com/forum/#!forum/agora-voting
+https://groups.google.com/forum/#!forum/agora-voting  
 
-org website
+org website  
 
-http://agoravoting.org/
+http://agoravoting.org/  
 
 Link to a web page describing your organization's public IRC channel:
 
-Feed URL:
+Feed URL:  
 
-Twitter URL: https://twitter.com/agoravoting
+Twitter URL: https://twitter.com/agoravoting  
 
-Google+ URL:
+Google+ URL:  
 
-Blog page: https://blog.agoravoting.org/
+Blog page: https://blog.agoravoting.org/  
 
 Facebook URL: https://www.facebook.com/AgoraVoting
 
