@@ -21,13 +21,12 @@ Agora-core-view contais the whole interface for agora v3, and it's developed wit
 [verificatum](http://verificatum.org/) is an [open source](https://github.com/agoravoting/verificatum) library that implements a mix-net. This library was used in the 2013 Norwegian parliamentary election. Agora Voting currently uses this mix-net.
 
 ### election-orchestra  
-This software orchestrates the authorities servers to create election public-keys and perform the tallying using verificatum for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
-[Election Orchestra github page](https://github.com/agoravoting/election-orchestra)  
-[verificatum github page](https://github.com/agoravoting/verificatum)  
+[election-orchestra](https://github.com/agoravoting/election-orchestra) orchestrates the authorities servers to create election public-keys and performs the tallying using [verificatum](https://github.com/agoravoting/verificatum)  for the mix-net and [frestq](https://github.com/agoravoting/frestq) for the communication and orchestration of tasks. Verificatum is the implementation of a mix-net.  
 
 ### agora-results
 
 ### agora-airgap
+
 
 ### agora-verifier
 
@@ -116,8 +115,14 @@ end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificab
 **Knowledge Prerequisite:** Scala, Javascript, Python  
 **Difficulty** Medium  
 **Mentor:**   
-pair-wise comparison  
-new options added on an on-going election  
+
+### Project: new options added on an on-going election  
+**Brief explanation:**   
+**Expected results:**  
+**Dependencies**  
+**Knowledge Prerequisite:**  
+**Difficulty**
+**Mentor:**  
 
 ### Project: mobile-app  
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create a mobile phone app.  
