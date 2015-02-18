@@ -1,37 +1,4 @@
-See also: GSoc Instructions  
-
-org id: agora-voting  
-org name: Agora Voting
-  
-organization description:
-
-Agora Voting is a project aimed to develop an open source voting software that allows any organization to carry out secure, flexible, transparent and cost-effective electoral processes. Agora Voting is a project that started as "Agora Ciudadana" (Citizens Agora) in the spanish Internet Party as of 2009. Afterwards, the developers decided to separate the project and make it independent from the political party, for the project to work autonomously as a general purpose voting system so that other organizations could use it.  In 2013 Agora Voting was used in the spanish congress via the "Baldovi seat initiative" and by the spanish political party Podemos for their internal electoral processes and primaries. The largest voting held with Agora Voting saw more than 115k voters. In 2014 a startup called Agora Voting SL was also created by the main developers of the project.
-
-tags: agora-voting, security, democracy, electronic voting  
-
-main license: AGPLv3  
-
-Main mailing list:  
-
-https://groups.google.com/forum/#!forum/agora-voting   
-
-org website   
-
-http://agoravoting.org/  
-
-public IRC channel:   
-
-https://github.com/agoravoting/agora-core-view/wiki/Agora-Voting-IRC-Channel  
-
-Feed URL:  
-
-Twitter URL: https://twitter.com/agoravoting  
-
-Google+ URL:  
-
-Blog page: https://blog.agoravoting.org/  
-
-Facebook URL: https://www.facebook.com/AgoraVoting  
+See also: [GSoc Instructions](https://github.com/agoravoting/agora-core-view/wiki/GSoc-Instructions)  
 
 # Guidelines for students  
 
