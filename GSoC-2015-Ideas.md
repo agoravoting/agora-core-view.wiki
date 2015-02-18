@@ -125,7 +125,7 @@ The idea is to enable the setup of a secure computer for using the agora audit t
 ### Project: new options added on an on-going election  
 **Brief explanation:** In our experience it is often that organizations need to add new options that they forgot to add on an on-going election. Right now this is done manually, the idea is  to implement an interface to make this option easier.  
 
-Agora-core-view is the backend that serves the webpages, including the election admin webpages and therefore the web interface would be created there. Administration of the database is done via agora-elections so agora-elections would receive the command to add new voting options to the on-going election's db.  
+Agora-core-view is the backend that serves the webpages, including the election admin webpages and therefore the web interface would be created there. Administration of the database is done via agora-elections so agora-elections would receive the command to add new voting options to the on-going election db.  
 **Expected results:** The possibility to add a new voting option on an on-going election through an interface served by agora-core-view, being the command accepted and processed by agora-elections  
 **Dependencies** [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
 **Knowledge Prerequisite:** Javascript for the web interface in agora-core-view and Scala for the db update in agora-elections  
