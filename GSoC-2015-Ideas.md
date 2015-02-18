@@ -98,6 +98,8 @@ This software is developed with Python.
 
 #   Ideas
 
+The following list of ideas is ordered from Easy to Hard.
+
 ### Project: nixOS packages
 **Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
 **Expected results:** Nix packages of Agora Voting  
