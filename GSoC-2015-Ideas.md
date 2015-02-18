@@ -112,7 +112,7 @@ The idea is to create Nix packages for the election authorities that do the tall
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
  
-### Project: seL4
+### Project: agora-audit on seL4 
 **Brief explanation:** Agora Voting puts the enphasis on secure and verifiable votings. The agora-audit tool that is part of agora-airgap is used to [audit a spoiled ballot](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) with the 'cast or cancel' procedure. When you are about to emit your vote, you are given the option to spoil the ballot, in which case the auditable ballot is shown to the user. This auditable ballot can be audited on another secure computer using the agora-audit tool.
 
 The idea is to enable the setup of a secure computer for using the agora audit tool developing a number of scripts to build, install and configure agora-audit (which is part of agora-airgap) on seL4. seL4 is an OS that is proved secure in a very strong sense by using [formal verification](http://sel4.systems/FAQ/#verif), and therefore using agora-audit on seL4 would achieve the objective of running it on a secure computer.  
@@ -122,25 +122,13 @@ The idea is to enable the setup of a secure computer for using the agora audit t
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
-### Project: mobile-app  
+### Project: Agora Voting mobile-app  
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create an android or iOs app.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
 **Expected results:**  An android app to vote.  
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Some knowledge of Javascript and/or previous experience with creating some App for Android or iOs would be advisable  
 **Difficulty** Easy  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com) 
-
-### Project: add more voting systems and authentication methods  
-**Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
-
-Agora Voting is quite modular now so in order to add a new voting (counting) system or to add a new authentication method you would only to modify one or two projects. The voting system would be added into agora-results, which translates the votes each option received into the results (the seats each option received). To add a new voting system agora-core-view would also need to be modified, but only to add the name of the new voting system to the dropdown list of voting systems for an election. 
-
-To add a new authentication method only authapi needs to be modified. Authapi is designed to be [easy to add new python modules](https://github.com/agoravoting/authapi/blob/master/Development.md) for the new authentication methods.
-**Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
-**Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Python would be used for adding new authentication methods (authapi). Adding new voting systems needs the use of Python for agora-results and just a bit of Javascript on agora-core-view    
-**Difficulty** Easy  
-**Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 
 ### Project: new options added on an on-going election  
 **Brief explanation:** In our experience it is often that organizations need to add new options that they forgot to add on an on-going election. Right now this is done manually, the idea is  to implement an interface to make this option easier.  
@@ -150,7 +138,21 @@ Agora-core-view is the backend that serves the webpages, including the election 
 **Dependencies** [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
 **Knowledge Prerequisite:** Javascript for the web interface in agora-core-view and Scala for the db update in agora-elections  
 **Difficulty** Easy  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+
+### Project: vote delegation interface  
+**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation and v2 had vote delegation support.  
+
+At the conceptual/tally level, adding vote delegation support means that for each election there will be two different votings and tallys, [this article explains how it works](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/). Adding vote delegation support is not trivial because it involves modifications in several modules of Agora Voting. Because the large extent of the work needed to implement vote delegation, this project idea deals exclusively with implementing the web interface changes needed to support vote delegation. It does not deal with any database changes and it doesn't deal with changes in the tally process (like having to do two tallies) and it does not deal with the work to support verification of that tally process.
+
+[agora-core-view](https://github.com/agoravoting/agora-core-view) would need to be modified to add the a view to delegate into someone, another view for the option to become a delegate themselves (a user could create a number of different delegate profiles), and the option for election admins to allow vote delegation. **These views are not expected to do any real work, they will work as mockup interfaces calling void placeholder functions.  **
+ 
+**Expected results:**  The option of vote delegation for a given election on Agora Voting v3 interface on agora-core-view  
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Knowledge Prerequisite:** Javascript, AngularJS, CSS  
+**Difficulty**  Easy  
+**Mentors:**  Daniel García (danigm AT agoravoting DOT com)  
+  
 
 ### Project: election-orchestra substitute  
 **Brief explanation:** The [election-orchestra](https://github.com/agoravoting/election-orchestra) replacement would work in a similar way: it would be installed in a number of different servers which are the authorities for a given election. It receives as input all the encrypted ballots and the output is the number of votes each option has received, which is the tally. The software does all the intermediate steps, which involves communication between the different authorities, a number of different re-encryptions of the ballots, and the publishing of each intermediate step for them to be auditable. The tally process starts with a call from agora-elections. 
@@ -178,18 +180,17 @@ election-orchestra needs to hard-code one authority/server as the director of th
 **Difficulty** Medium  
 **Mentor:**   Félix Robles  (felrobelv AT gmail DOT com)    
 
-### Project: vote delegation interface  
-**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation and v2 had vote delegation support.  
+### Project: add more voting systems and authentication methods  
+**Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
 
-At the conceptual/tally level, adding vote delegation support means that for each election there will be two different votings and tallys, [this article explains how it works](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/). Adding vote delegation support is not trivial because it involves modifications in several modules of Agora Voting. **Because the large extent of the work needed to implement vote delegation, this project idea deals exclusively with implementing the web interface changes needed to support vote delegation.** It does not deal with any database changes and it doesn't deal with changes in the tally process (like having to do two tallies) and it does not deal with the work to support verification of that tally process.
+Agora Voting is quite modular now so in order to add a new voting (counting) system or to add a new authentication method you would only to modify one or two projects. The voting system would be added into agora-results, which translates the votes each option received into the results (the seats each option received). To add a new voting system agora-core-view would also need to be modified, but only to add the name of the new voting system to the dropdown list of voting systems for an election. 
 
-[agora-core-view](https://github.com/agoravoting/agora-core-view) would need to be modified to add the a view to delegate into someone, another view for the option to become a delegate themselves (a user could create a number of different delegate profiles), and the option for election admins to allow vote delegation. These views are not expected to do any real work, they will work as mockup interfaces calling void functions.  
- 
-**Expected results:**  The option of vote delegation for a given election on Agora Voting v3 interface on agora-core-view  
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Javascript, AngularJS, CSS  
-**Difficulty**  Medium  
-**Mentors:**  Daniel García (danigm AT agoravoting DOT com)  
+To add a new authentication method only authapi needs to be modified. Authapi is designed to be [easy to add new python modules](https://github.com/agoravoting/authapi/blob/master/Development.md) for the new authentication methods.
+**Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
+**Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Knowledge Prerequisite:** Python would be used for adding new authentication methods (authapi). Adding new voting systems needs the use of Python for agora-results and just a bit of Javascript on agora-core-view    
+**Difficulty** Easy  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 
 
 ### Project: Multiple servers as a distributed ballot-box  
