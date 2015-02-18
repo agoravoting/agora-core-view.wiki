@@ -169,7 +169,7 @@ The student would not need an actual FPGA (although there are cheap FPGAs), as L
 ### Project: all-our-ideas kind of voting  
 **Brief explanation:** Add a pair-wise comparison voting system, like in the [all-our-ideas](http://www.allourideas.org/) webpage. The voter has to choose preference between two randomly chosen voting options.  
 
-The interface changes have to be implemented on agora-core-view, adding this new election as an option for the creator of the elections, and a new view for the voter. Some small changes would need to be done on agora-elections so that it properly calls election-orchestra's tally for this new kind of election. Finally, agora-results needs to be modified as the election results for this type of voting is not a direct result of the tally.  
+The interface changes have to be implemented on agora-core-view, adding this new type election as an option for the elections admins, and a new view for the voter for this type of election. Some small changes would need to be done on agora-elections so that it properly calls election-orchestra's tally for this new kind of election. Finally, agora-results needs to be modified as the election results for this type of voting is not a direct result of the tally.  
 
 **Expected results:** The interface for a pairwise comparison voting in agora-core-view, and the modifications needed on agora-elections and agora-results to do the tally for that type of voting   
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
