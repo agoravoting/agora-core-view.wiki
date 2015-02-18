@@ -147,7 +147,7 @@ At the conceptual/tally level, adding vote delegation support means that for eac
   
 
 ### Project: Agora Voting mobile-app  
-**Brief explanation:** The present way of voting with a mobile phone is via a webpage. All the html/javascript webpages served by the [agora-core-view](https://github.com/agoravoting/agora-core-view) can be packaged into a mobile (Android or iOs) app, so that the user doesn't need to download those webpages each time is going to vote, and the interface could be adapted and enhanced to be more mobile friendly.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
+**Brief explanation:** The present way of voting with a mobile phone is via a webpage. All the html/javascript webpages served by the [agora-core-view](https://github.com/agoravoting/agora-core-view) can be packaged into a mobile (Android or iOs) app, so that the user doesn't need to download those webpages each time is going to vote, and the interface could be adapted and enhanced to be more mobile friendly.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.  
 **Expected results:**  A mobile (Android or iOs) app to vote, packaging the webpages presently served by agora-core-view  
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Some experience with Javascript/html/CSS and previous experience with creating some App for Android or iOs would be advisable  
@@ -208,7 +208,7 @@ election-orchestra presently hardcodes one election authority/server as the dire
 **Difficulty**  Hard  
 **Mentor:**   Daniel García (danigm AT agoravoting DOT com)  
 
-### Project: Improve verifiability / dispute-freeness  
+### Project: Improve dispute-freeness with ballots signed by both parties
 **Brief explanation:** After a ballot is cast in the ballot box, you can personally verify that your ballot is in the tally. But even if you can personally know that your vote is not in the tally, you cannot demonstrate it to other people. Dispute-freeness would mean that everybody can check that everybody else's ballots were actually emitted by them.  
 **Expected results:**  
 * votes signed by the ballotbox server, with external timestamp server signature  
@@ -217,13 +217,5 @@ election-orchestra presently hardcodes one election authority/server as the dire
   
 **Dependencies**  [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
-**Difficulty** Hard  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
-
-### Project: use another mixnet  
-**Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
-**Expected results:** Agora Voting using a mix-net other than Verificatum  
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
-**Knowledge Prerequisite:** Java, Python, Javascript, understanding of public key cryptography infrastructure  
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
