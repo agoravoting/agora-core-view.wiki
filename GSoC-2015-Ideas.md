@@ -158,14 +158,6 @@ Agora-core-view is the backend that serves the webpages, including the election 
 **Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
-
-### Project: use another mixnet  
-**Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
-**Expected results:** Agora Voting using a mix-net other than Verificatum  
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
-**Knowledge Prerequisite:** Java, Python, Javascript, understanding of public key cryptography infrastructure  
-**Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: open hardware (FPGA etc)/software voting machine  
@@ -214,3 +206,11 @@ Agora-core-view is the backend that serves the webpages, including the election 
 **Difficulty**  Hard  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 implies plugins support  
+
+### Project: use another mixnet  
+**Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
+**Expected results:** Agora Voting using a mix-net other than Verificatum  
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
+**Knowledge Prerequisite:** Java, Python, Javascript, understanding of public key cryptography infrastructure  
+**Difficulty** Hard  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
