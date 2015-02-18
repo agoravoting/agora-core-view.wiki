@@ -146,16 +146,6 @@ At the conceptual/tally level, adding vote delegation support means that for eac
 **Mentors:**  Daniel García (danigm AT agoravoting DOT com)  
   
 
-### Project: election-orchestra substitute  
-**Brief explanation:** The [election-orchestra](https://github.com/agoravoting/election-orchestra) replacement would work in a similar way: it would be installed in a number of different servers which are the authorities for a given election. It receives as input all the encrypted ballots and the output is the number of votes each option has received, which is the tally. The software does all the intermediate steps, which involves communication between the different authorities, a number of different re-encryptions of the ballots, and the publishing of each intermediate step for them to be auditable. The tally process starts with a call from agora-elections. 
-
-election-orchestra presently hardcodes one election authority/server as the director of the tally process, the replacement software would use a distributed scheduling algorithm to eliminate the possibility of a single point of failure event and determine which authority will be the director of the tally process. The software should probably be developed with Java or Scala as the mix-net library Verificatum is written in Java.  
-**Expected results:**  An election tally orchestration software that allows any authority to be the director of the tally process.  
-**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum) [election-orchestra],(https://github.com/agoravoting/election-orchestra)   
-**Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
-**Difficulty**  Medium  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
-
 ### Project: Agora Voting mobile-app  
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. All the html/javascript webpages served by the [agora-core-view](https://github.com/agoravoting/agora-core-view) can be packaged into a mobile (Android or iOs) app, so that the user doesn't need to download those webpages each time is going to vote, and the interface could be adapted and enhanced to be more mobile friendly.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
 **Expected results:**  A mobile (Android or iOs) app to vote, packaging the webpages presently served by agora-core-view
@@ -190,9 +180,19 @@ To add a new authentication method only authapi needs to be modified. Authapi is
 **Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
 **Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Python would be used for adding new authentication methods (authapi). Adding new voting systems needs the use of Python for agora-results and just a bit of Javascript on agora-core-view    
-**Difficulty** Easy  
+**Difficulty** Medium  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 
+
+### Project: election-orchestra substitute  
+**Brief explanation:** The [election-orchestra](https://github.com/agoravoting/election-orchestra) replacement would work in a similar way: it would be installed in a number of different servers which are the authorities for a given election. It receives as input all the encrypted ballots and the output is the number of votes each option has received, which is the tally. The software does all the intermediate steps, which involves communication between the different authorities, a number of different re-encryptions of the ballots, and the publishing of each intermediate step for them to be auditable. The tally process starts with a call from agora-elections. 
+
+election-orchestra presently hardcodes one election authority/server as the director of the tally process, the replacement software would use a distributed scheduling algorithm to eliminate the possibility of a single point of failure event and determine which authority will be the director of the tally process. The software should probably be developed with Java or Scala as the mix-net library Verificatum is written in Java.  
+**Expected results:**  An election tally orchestration software that allows any authority to be the director of the tally process.  
+**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum) [election-orchestra],(https://github.com/agoravoting/election-orchestra)   
+**Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols and the basics of scheduling  
+**Difficulty**  Hard  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: Multiple servers as a distributed ballot-box  
 **Brief explanation:** As of now only one server of agora-elections can receive the ballots for a given election. The idea is to implement a new version where different servers or authorities can collect the ballots. This project could be related to the "dispute-freeness" project because it could also be implemented with votes signed by the server and the client and with an auditable immutable log with a merkle tree.    
