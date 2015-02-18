@@ -157,13 +157,14 @@ Agora-core-view is the backend that serves the webpages, including the election 
 
 election-orchestra needs to hard-code one authority/server as the director of the tally process, the replacement software would use a distributed/polling algorithm to determine which authority will be the director of the tally process. The software should probably be developed with Java or Scala as the mix-net library Verificatum is written in Java.  
 **Expected results:**  An election tally orchestration software that allows any authority to be the director of the tally process.  
-**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum) [election-orchestra](https://github.com/agoravoting/election-orchestra)   
+**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum) [election-orchestra],(https://github.com/agoravoting/election-orchestra)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: open hardware (FPGA etc)/software voting machine  
 **Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
+- agora audit nada más o cabina de votación?
 **Expected results:** A voting machine using Agora Airgap as a library, a simple graphic interface, and an OpenRISC FPGA-based airgap computer.  
 **Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap)  
 **Knowledge Prerequisite:**  C++ language, probably python for the interface, GNU/Linux OS  
@@ -173,13 +174,13 @@ election-orchestra needs to hard-code one authority/server as the director of th
 ### Project: all-our-ideas kind of voting  
 **Brief explanation:** Add a pair-wise comparison voting system, like in the [all-our-ideas](http://www.allourideas.org/) webpage. Both the backend and frontend would need to be modified, as well as the tally module.  
 **Expected results:** A pairwise voting system as an option in Agora Voting  
-**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [Agora Verifier](https://github.com/agoravoting/agora-verifier), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
+**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [agora-verifier](https://github.com/agoravoting/agora-verifier), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
 **Knowledge Prerequisite:** Scala, Javascript, Python  
 **Difficulty** Medium  
 **Mentor:**   Félix Robles  (felrobelv AT gmail DOT com)   
 
 
-### Project: Receive ballots from different servers  
+### Project: Multiple servers as a distributed ballot-box  
 **Brief explanation:** As of now only one server of agora-elections can receive the ballots for a given election. The idea is to implement a new version where different servers or authorities can collect the ballots. This project could be related to the "dispute-freeness" project because it could also be implemented with votes signed by the server and the client and with an auditable immutable log with a merkle tree.    
 **Expected results:** A distributed version of agora-elections that allows different servers to securely collect ballots.  
 **Dependencies** [agora elections](https://github.com/agoravoting/agora_elections)     
@@ -192,22 +193,25 @@ election-orchestra needs to hard-code one authority/server as the director of th
 **Expected results:**  
 * votes signed by the ballotbox server, with external timestamp server signature  
 * votes signed by the client with anonymous credential  
-* client credentials/votes revocation lists (signed by ballotbox server)  
-* auditable immutable log with a merkle tree  
+* client credentials/votes revocation lists (signed by ballotbox server) 
   
-**Dependencies**  [agora elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
+**Dependencies**  [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
 ### Project: vote delegation support  
-**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but [the secure voting scheme](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/) allows vote delegation and v2 had vote delegation support. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
-**Expected results:**  The option of vote delegation for a given election on Agora Voting v3.
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
-**Knowledge Prerequisite:** Javascript, Python  
-**Difficulty**  Hard  
-**Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
-implies plugins support  
+**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation and v2 had vote delegation support.  
+
+Adding vote delegation support is not trivial because it involves modifications in several modules of Agora Voting. At the conceptual/tally level, adding vote delegation support means that for each election there will be two different votings and tallys, [this article explains how it works](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/). Therefore [election-orchestra](https://github.com/agoravoting/election-orchestra) would need to do two tallys for that election.
+
+Also, [agora-core-view](https://github.com/agoravoting/agora-core-view) would need to be modified to add the interface to delegate into someone, the option for each user to become a delegate themselves (actually, a user could create a number of different delegate profiles), and the option for election admins to allow vote delegation. Moreover, [agora-elections](https://github.com/agoravoting/agora_elections) would need to be modified to accept delegated elections, to create delegated elections in the db and to call election-orchestra for each tally. [agora-results](https://github.com/agoravoting/agora-results) would need to be modified to be able to merge both tallies and produce the final count for the election. [agora-verifier](https://github.com/agoravoting/agora-verifier) would need to be modified to verify that count.  
+ 
+**Expected results:**  The option of vote delegation for a given election on Agora Voting v3
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results), [agora-verifier](https://github.com/agoravoting/agora-verifier)
+**Knowledge Prerequisite:** Javascript, Python, Bash, Scala
+**Difficulty**  Hard 
+**Mentors:**  Daniel García (danigm AT agoravoting DOT com),   Félix Robles  (felrobelv AT gmail DOT com)
 
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
