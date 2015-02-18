@@ -218,6 +218,6 @@ Votes will be signed by the client with an anoymous credential (a certificate si
 * client credentials/votes revocation lists (signed by ballotbox server) 
   
 **Dependencies**  [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra)  
-**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
+**Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Scala, Python, Javascript    
 **Difficulty** Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
