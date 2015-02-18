@@ -153,9 +153,11 @@ Agora-core-view is the backend that serves the webpages, including the election 
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
 ### Project: election-orchestra substitute  
-**Brief explanation:** election-orchestra needs one of the authorities to be the director of the tasks for doing the tally for an election. Election Orchestra has a number of limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
-**Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
-**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
+**Brief explanation:** The election-orchestra replacement would work in a similar way: it would be installed in a number of different servers which are the authorities for a given election. It receives as input all the encrypted ballots and the output is the number of votes each option has received, which is the tally. The software does all the intermediate steps, which involves communication between the different authorities, a number of different re-encryptions of the ballots, and the publishing of each intermediate step for them to be auditable. The tally process starts with a call from agora-elections. 
+
+election-orchestra needs to hard-code one authority/server as the director of the tally process, the replacement software would use a distributed/polling algorithm to determine which authority will be the director of the tally process. The software should probably be developed with Java or Scala as the mix-net library Verificatum is written in Java.  
+**Expected results:**  An election tally orchestration software that allows any authority to be the director of the tally process.  
+**Dependencies**  [verificatum](https://github.com/agoravoting/verificatum) [election-orchestra](https://github.com/agoravoting/election-orchestra)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
