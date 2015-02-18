@@ -111,6 +111,16 @@ The idea is to create Nix packages for the election authorities that do the tall
 **Knowledge Prerequisite:** Previous experience use of packaging systems and perhaps creation of packages for a packaging system, and basic knowledge of Linux  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
+ 
+### Project: seL4
+**Brief explanation:** Agora Voting puts the enphasis on secure and verifiable votings. The agora-audit tool that is part of agora-airgap is used to [audit a spoiled ballot](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) with the 'cast or cancel' procedure. When you are about to emit your vote, you are given the option to spoil the ballot, in which case the auditable ballot is shown to the user. This auditable ballot can be audited on another secure computer using the agora-audit tool.
+
+The idea is to enable the setup of a secure computer for using the agora audit tool developing a number of scripts to build, install and configure agora-audit (which is part of agora-airgap) on seL4. seL4 is an OS that is proved secure in a very strong sense by using [formal verification](http://sel4.systems/FAQ/#verif), and therefore using agora-audit on seL4 would achieve the objective of running it on a secure computer.  
+**Expected results:** Scripts that allow to compile and execute agora-airgap on seL4  
+**Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap)   
+**Knowledge Prerequisite:** some knowledge of C++, some experience with Makefiles would prove useful to compile agora-airgap, and Bash or Python for the scripting  
+**Difficulty** Easy  
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: mobile-app  
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create an android or iOs app.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
@@ -149,16 +159,6 @@ Agora-core-view is the backend that serves the webpages, including the election 
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
- 
-### Project: seL4
-**Brief explanation:** Agora Voting puts the enphasis on secure and verifiable votings. The agora-audit tool that is part of agora-airgap is used to [audit a spoiled ballot](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) with the 'cast or cancel' procedure. When you are about to emit your vote, you are given the option to spoil the ballot, in which case the auditable ballot is shown to the user. This auditable ballot can be audited on another secure computer using the agora-audit tool.
-
-The idea is to enable the setup of a secure computer for using the agora audit tool developing a number of scripts to build, install and configure agora-audit (which is part of agora-airgap) on seL4. seL4 is an OS that is proved secure in a very strong sense by using [formal verification](http://sel4.systems/FAQ/#verif), and therefore using agora-audit on seL4 would achieve the objective of running it on a secure computer.  
-**Expected results:** scripts that allow to compile and execute agora-airgap on seL4  
-**Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap)   
-**Knowledge Prerequisite:** some knowledge of C++, some experience with Makefiles would prove useful to compile agora-airgap, and Bash or Python for the scripting  
-**Difficulty** Medium  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
