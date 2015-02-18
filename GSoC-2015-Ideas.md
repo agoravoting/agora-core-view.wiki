@@ -151,13 +151,14 @@ Agora-core-view is the backend that serves the webpages, including the election 
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
  
 ### Project: seL4
-**Brief explanation:** agora-airgap is used both to create a ballot and to audit it. agora-verifier is used to verify the tally process. They are part of the tools used to provide an end-to-end verifiable voting system. Using seL4 operating system properties of formal software verification adds security to the forementioned end-to-end verifiable voting system.  
-**Expected results:** agora-airgap and/or agora-verifier verified running on seL4  
-**Dependencies** [agora-verifier](https://github.com/agoravoting/agora-verifier), [agora-airgap](https://github.com/agoravoting/agora-airgap)  
-**Knowledge Prerequisite:**  
+**Brief explanation:** Agora Voting puts the enphasis on secure and verifiable votings. The agora-audit tool that is part of agora-airgap is used to [audit a spoiled ballot](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) with the 'cast or cancel' procedure. When you are about to emit your vote, you are given the option to spoil the ballot, in which case the auditable ballot is shown to the user. This auditable ballot can be audited on another secure computer using the agora-audit tool.
+
+The idea is to enable the setup of a secure computer for using the agora audit tool developing a number of scripts to build, install and configure agora-audit (which is part of agora-airgap) on seL4. seL4 is an OS that is proved secure in a very strong sense by using [formal verification](http://sel4.systems/FAQ/#verif), and therefore using agora-audit on seL4 would achieve the objective of running it on a secure computer.  
+**Expected results:** scripts that allow to compile and execute agora-airgap on seL4  
+**Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap)   
+**Knowledge Prerequisite:** some knowledge of C++, some experience with Makefiles would prove useful to compile agora-airgap, and Bash or Python for the scripting  
 **Difficulty** Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
-end-to-end verifiable tools http://sel4.systems/  sistema de voto 100% verificable. hacer algo con sel4, algo que sea viable en el tiempo en que se propone  
 
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
