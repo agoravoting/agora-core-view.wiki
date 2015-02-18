@@ -106,17 +106,17 @@ The following list of ideas is ordered from Easy to Hard.
 Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) stateless approach for Agora Voting would allow for [deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks](http://gfxmonk.net/2015/01/03/nixos-and-stateless-deployment.html) while maintaining older versions of the software. It could also be integrated with ansible.  
 
 The idea is to create Nix packages for the election authorities that do the tally using election-orchestra and the main server backend (agora-core-view) and virtual ballot box(agora-elections). The use of the functional stateless approach would allow for an easier deployment of election authorities for any organization that wants to use Agora Voting and deterministic builds that allow to check that the deployment is correct.
-**Expected results:** Nix packages of agora-core-view, agora-elections and election-orchestra, integration of the NixOs with the agora-dev-box project
+**Expected results:** Nix packages of agora-core-view, agora-elections and election-orchestra, integration of the NixOs with the agora-dev-box project  
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)  
 **Knowledge Prerequisite:** Previous experience use of packaging systems and perhaps creation of packages for a packaging system, and basic knowledge of Linux  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
 ### Project: mobile-app  
-**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create a mobile phone app.  
-**Expected results:**  A mobile app to vote.  
+**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create an android or iOs app.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
+**Expected results:**  An android app to vote.  
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Javascript  
+**Knowledge Prerequisite:** Some knowledge of Javascript and/or previous experience with creating some App for Android or iOs would be advisable
 **Difficulty** Easy  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 use current javascript app to put it in a packaged app  
