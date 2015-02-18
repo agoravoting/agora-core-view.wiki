@@ -148,18 +148,21 @@ At the conceptual/tally level, adding vote delegation support means that for eac
 
 ### Project: Agora Voting mobile-app  
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. All the html/javascript webpages served by the [agora-core-view](https://github.com/agoravoting/agora-core-view) can be packaged into a mobile (Android or iOs) app, so that the user doesn't need to download those webpages each time is going to vote, and the interface could be adapted and enhanced to be more mobile friendly.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
-**Expected results:**  A mobile (Android or iOs) app to vote, packaging the webpages presently served by agora-core-view
+**Expected results:**  A mobile (Android or iOs) app to vote, packaging the webpages presently served by agora-core-view  
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Some experience with Javascript/html/CSS and previous experience with creating some App for Android or iOs would be advisable  
 **Difficulty** Medium  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com) 
 
 
-### Project: open hardware (FPGA etc)/software voting machine  
-**Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
-**Expected results:** A voting machine using Agora Airgap as a library, a simple graphic interface, and an OpenRISC FPGA-based airgap computer.  
-**Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap)  
-**Knowledge Prerequisite:**  C++ language, probably python for the interface, GNU/Linux OS  
+### Project: FPGA open hardware voting machine simulator 
+**Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program agora-airgap. The idea is to install agora-airgap on an Open Hardware FPGA-based [OpenRISC](http://en.wikipedia.org/wiki/OpenRISC) airgap computer to generate the encrypted ballot in the airgap computer and modify the agora-core-view interface to be able to cast a ballot generated in another computer (the airgap computer). That way the airgap computer could be considered a voting machine.  
+
+The student would not need an actual FPGA (although there are cheap FPGAs), as Linux can be run on a  virtual OpenRISC computer simulator and there  are some scripts to do it already. Some work needs to be done to update the scripts and compile and run agora-airgap in the OpenRISC simulator. Then an option with a new view would need to be added to the agora-core-view project, so that voters can cast  encrypted ballot generated in another computer.  
+
+**Expected results:** An option on Agora Voting v3 to cast a ballot generated in another computer, and updating agora-airgap to be able to generate votes on an OpenRISC simulator
+**Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
+**Knowledge Prerequisite:**  Javascript, C++, experience developing for Linux  
 **Difficulty** Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
