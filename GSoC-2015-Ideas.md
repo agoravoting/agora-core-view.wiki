@@ -113,7 +113,7 @@ The idea is to create Nix packages for the election authorities that do the tall
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
  
 ### Project: agora-audit on seL4 
-**Brief explanation:** Agora Voting puts the enphasis on secure and verifiable votings. The agora-audit tool that is part of agora-airgap is used to [audit a spoiled ballot](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) with the 'cast or cancel' procedure. When you are about to emit your vote, you are given the option to spoil the ballot, in which case the auditable ballot is shown to the user. This auditable ballot can be audited on another secure computer using the agora-audit tool.
+**Brief explanation:** Agora Voting puts the emphasis on secure and verifiable votings. The agora-audit tool that is part of agora-airgap is used to [audit a spoiled ballot](https://www.usenix.org/legacy/event/evt07/tech/full_papers/benaloh/benaloh.pdf) with the 'cast or cancel' procedure. When you are about to emit your vote, you are given the option to spoil the ballot, in which case the auditable ballot is shown to the user. This auditable ballot can be audited on another secure computer using the agora-audit tool.
 
 The idea is to enable the setup of a secure computer for using the agora audit tool developing a number of scripts to build, install and configure agora-audit (which is part of agora-airgap) on seL4. seL4 is an OS that is proved secure in a very strong sense by using [formal verification](http://sel4.systems/FAQ/#verif), and therefore using agora-audit on seL4 would achieve the objective of running it on a secure computer.  
 **Expected results:** Scripts that allow to compile and execute agora-airgap on seL4  
