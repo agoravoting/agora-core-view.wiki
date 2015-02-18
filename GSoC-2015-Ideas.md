@@ -133,10 +133,12 @@ To add a new authentication method only authapi needs to be modified. Authapi is
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 
 ### Project: new options added on an on-going election  
-**Brief explanation:** Sometimes a new voting option needs to be added on an on-going election. The idea is to implement an interface to make this option easier.  
-**Expected results:** The possibility to add a new voting option on an on-going election through an interface.  
+**Brief explanation:** In our experience it is often that organizations need to add new options that they forgot to add on an on-going election. Right now this is done manually, the idea is  to implement an interface to make this option easier.  
+
+Agora-core-view is the backend that serves the webpages, including the election admin webpages and therefore the web interface would be created there. Administration of the database is done via agora-elections so agora-elections would receive the command to add new voting options to the on-going election's db.  
+**Expected results:** The possibility to add a new voting option on an on-going election through an interface served by agora-core-view, being the command accepted and processed by agora-elections  
 **Dependencies** [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
-**Knowledge Prerequisite:** Python, Javascript  
+**Knowledge Prerequisite:** Javascript for the web interface in agora-core-view and Scala for the db update in agora-elections
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
