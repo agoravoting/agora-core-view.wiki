@@ -116,7 +116,7 @@ The idea is to create Nix packages for the election authorities that do the tall
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create an android or iOs app.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
 **Expected results:**  An android app to vote.  
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Some knowledge of Javascript and/or previous experience with creating some App for Android or iOs would be advisable
+**Knowledge Prerequisite:** Some knowledge of Javascript and/or previous experience with creating some App for Android or iOs would be advisable  
 **Difficulty** Easy  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com) 
 
@@ -138,12 +138,12 @@ To add a new authentication method only authapi needs to be modified. Authapi is
 Agora-core-view is the backend that serves the webpages, including the election admin webpages and therefore the web interface would be created there. Administration of the database is done via agora-elections so agora-elections would receive the command to add new voting options to the on-going election's db.  
 **Expected results:** The possibility to add a new voting option on an on-going election through an interface served by agora-core-view, being the command accepted and processed by agora-elections  
 **Dependencies** [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
-**Knowledge Prerequisite:** Javascript for the web interface in agora-core-view and Scala for the db update in agora-elections
+**Knowledge Prerequisite:** Javascript for the web interface in agora-core-view and Scala for the db update in agora-elections  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
-### Project: Election Orchestra substitute  
-**Brief explanation:** Election Orchestra needs one of the authorities to be the director of the tasks while doing the tally for an election. Election Orchestra has other limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
+### Project: election-orchestra substitute  
+**Brief explanation:** election-orchestra needs one of the authorities to be the director of the tasks for doing the tally for an election. Election Orchestra has a number of limitations and it was developed with Python. The idea is to develop a new program that replaces Election Orchestra and frestq, that uses an algorithm to allow any authority to be the director of a tally. The software should probably be developed with Java or Scala as the mix-net library Verificatum is in Java.  
 **Expected results:**  An election orchestration software that allows any authority to be the director of the tally process.  
 **Dependencies**  [verificatum](https://github.com/agoravoting/verificatum)   
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
