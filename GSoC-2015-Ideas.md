@@ -153,7 +153,7 @@ Agora-core-view is the backend that serves the webpages, including the election 
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
 ### Project: election-orchestra substitute  
-**Brief explanation:** The election-orchestra replacement would work in a similar way: it would be installed in a number of different servers which are the authorities for a given election. It receives as input all the encrypted ballots and the output is the number of votes each option has received, which is the tally. The software does all the intermediate steps, which involves communication between the different authorities, a number of different re-encryptions of the ballots, and the publishing of each intermediate step for them to be auditable. The tally process starts with a call from agora-elections. 
+**Brief explanation:** The [election-orchestra](https://github.com/agoravoting/election-orchestra) replacement would work in a similar way: it would be installed in a number of different servers which are the authorities for a given election. It receives as input all the encrypted ballots and the output is the number of votes each option has received, which is the tally. The software does all the intermediate steps, which involves communication between the different authorities, a number of different re-encryptions of the ballots, and the publishing of each intermediate step for them to be auditable. The tally process starts with a call from agora-elections. 
 
 election-orchestra needs to hard-code one authority/server as the director of the tally process, the replacement software would use a distributed/polling algorithm to determine which authority will be the director of the tally process. The software should probably be developed with Java or Scala as the mix-net library Verificatum is written in Java.  
 **Expected results:**  An election tally orchestration software that allows any authority to be the director of the tally process.  
@@ -201,7 +201,7 @@ election-orchestra needs to hard-code one authority/server as the director of th
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
 
 ### Project: vote delegation support  
-**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
+**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but [the secure voting scheme](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/) allows vote delegation and v2 had vote delegation support. The way to do it is to have two elections: one for the delegates and another for the individual votes. Implementing vote delegation support is not trivial as it means changing both the interface and the back-ends.  
 **Expected results:**  The option of vote delegation for a given election on Agora Voting v3.
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [authapi](https://github.com/agoravoting/authapi), [Agora Verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:** Javascript, Python  
