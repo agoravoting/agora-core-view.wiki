@@ -209,8 +209,8 @@ Also, [agora-core-view](https://github.com/agoravoting/agora-core-view) would ne
  
 **Expected results:**  The option of vote delegation for a given election on Agora Voting v3
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results), [agora-verifier](https://github.com/agoravoting/agora-verifier)
-**Knowledge Prerequisite:** Javascript, Python, Bash, Scala
-**Difficulty**  Hard 
+**Knowledge Prerequisite:** Javascript, Python, Bash, Scala  
+**Difficulty**  Hard (the two mentors would collaborate in the development)  
 **Mentors:**  Daniel García (danigm AT agoravoting DOT com),   Félix Robles  (felrobelv AT gmail DOT com)
 
 ### Project: use another mixnet  
