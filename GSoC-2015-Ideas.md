@@ -160,7 +160,7 @@ At the conceptual/tally level, adding vote delegation support means that for eac
 
 The student would not need an actual FPGA (although there are cheap FPGAs), as Linux can be run on a  virtual OpenRISC computer simulator and there  are some scripts to do it already. Some work needs to be done to update the scripts and compile and run agora-airgap in the OpenRISC simulator. Then an option with a new view would need to be added to the agora-core-view project, so that voters can cast  encrypted ballot generated in another computer.  
 
-**Expected results:** An option on Agora Voting v3 to cast a ballot generated in another computer, and updating agora-airgap to be able to generate votes on an OpenRISC simulator
+**Expected results:** An option on Agora Voting v3 to cast a ballot generated in another computer, and updating agora-airgap to be able to generate votes on an OpenRISC simulator  
 **Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap), [agora-core-view](https://github.com/agoravoting/agora-core-view)   
 **Knowledge Prerequisite:**  Javascript, C++, experience developing for Linux  
 **Difficulty** Medium  
