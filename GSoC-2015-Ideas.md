@@ -122,14 +122,6 @@ The idea is to enable the setup of a secure computer for using the agora audit t
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
-### Project: Agora Voting mobile-app  
-**Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create an android or iOs app.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
-**Expected results:**  An android app to vote.  
-**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Some knowledge of Javascript and/or previous experience with creating some App for Android or iOs would be advisable  
-**Difficulty** Easy  
-**Mentor:**  Daniel García (danigm AT agoravoting DOT com) 
-
 ### Project: new options added on an on-going election  
 **Brief explanation:** In our experience it is often that organizations need to add new options that they forgot to add on an on-going election. Right now this is done manually, the idea is  to implement an interface to make this option easier.  
 
@@ -163,6 +155,15 @@ election-orchestra needs to hard-code one authority/server as the director of th
 **Knowledge Prerequisite:**  Knowledge of Java or Scala, understanding of communication protocols  
 **Difficulty**  Medium  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
+
+### Project: Agora Voting mobile-app  
+**Brief explanation:** The present way of voting with a mobile phone is via a webpage. All the html/javascript webpages served by the [agora-core-view](https://github.com/agoravoting/agora-core-view) can be packaged into a mobile (Android or iOs) app, so that the user doesn't need to download those webpages each time is going to vote, and the interface could be adapted and enhanced to be more mobile friendly.  There are different approaches to create an App from javascript code, for example for Android you could use [Webview](http://developer.android.com/reference/android/webkit/WebView.html) to display a webpage, [PhoneGap](http://phonegap.com/) allows you to create html/javascript-based multiplatform mobile Apps, and [Rhino](http://en.wikipedia.org/wiki/Rhino_%28JavaScript_engine%29) is a javascript engine written in Java.
+**Expected results:**  A mobile (Android or iOs) app to vote, packaging the webpages presently served by agora-core-view
+**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
+**Knowledge Prerequisite:** Some experience with Javascript/html/CSS and previous experience with creating some App for Android or iOs would be advisable  
+**Difficulty** Medium  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com) 
+
 
 ### Project: open hardware (FPGA etc)/software voting machine  
 **Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
