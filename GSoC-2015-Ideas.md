@@ -167,9 +167,12 @@ The student would not need an actual FPGA (although there are cheap FPGAs), as L
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: all-our-ideas kind of voting  
-**Brief explanation:** Add a pair-wise comparison voting system, like in the [all-our-ideas](http://www.allourideas.org/) webpage. Both the backend and frontend would need to be modified, as well as the tally module.  
-**Expected results:** A pairwise voting system as an option in Agora Voting  
-**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [agora-verifier](https://github.com/agoravoting/agora-verifier), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
+**Brief explanation:** Add a pair-wise comparison voting system, like in the [all-our-ideas](http://www.allourideas.org/) webpage. The voter has to choose preference between two randomly chosen voting options.  
+
+The interface changes have to be implemented on agora-core-view, adding this new election as an option for the creator of the elections, and a new view for the voter. Some small changes would need to be done on agora-elections so that it properly calls election-orchestra's tally for this new kind of election. Finally, agora-results needs to be modified as the election results for this type of voting is not a direct result of the tally.  
+
+**Expected results:** The interface for a pairwise comparison voting in agora-core-view, and the modifications needed on agora-elections and agora-results to do the tally for that type of voting   
+**Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
 **Knowledge Prerequisite:** Scala, Javascript, Python  
 **Difficulty** Medium  
 **Mentor:**   Félix Robles  (felrobelv AT gmail DOT com)    
@@ -197,9 +200,9 @@ election-orchestra presently hardcodes one election authority/server as the dire
 **Difficulty**  Hard  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
-### Project: Multiple servers as a distributed ballot-box  
+### Project: distributed version of agora-elections ballot-box
 **Brief explanation:** As of now only one server of agora-elections can receive the ballots for a given election. This can be considered a possible single point of failure. To avoid this, agora-elections should become a distributed system running on a number of different servers. Each server would be able to accept encrypted ballots. To coordinate and agree on which ballots have been accepted  an auditable immutable log with a merkle tree would be used, and every server would need to maintain a copy of the database.   
-**Expected results:** A distributed version of agora-elections that allows all servers to securely and consistently collect ballots, using an immutable log
+**Expected results:** A distributed version of agora-elections that allows all servers to securely and consistently collect ballots, using an immutable log  
 **Dependencies** [agora elections](https://github.com/agoravoting/agora_elections)     
 **Knowledge Prerequisite:** Understanding of public key cryptographic and communication systems,  Java/Scala or Python depending on implementation   
 **Difficulty**  Hard  
