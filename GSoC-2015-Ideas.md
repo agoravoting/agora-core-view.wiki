@@ -211,7 +211,7 @@ election-orchestra presently hardcodes one election authority/server as the dire
 ### Project: Improve dispute-freeness with ballots signed by both parties
 **Brief explanation:** In the present, if someone impersonates your vote, you can detect that your vote is not in the tally, but you cannot it demonstrate to others. This would be solved if the encrypted ballots are signed both by the voter and the ballot-box server, which would add dispute-freeness to the properties of the Agora Voting system.   
 
-Votes will be signed by the client with an anoymous credential (a certificate signed by the census authority) and by the ballot-box server (agora-elections). The census authority would then be able to create client credentials/votes revocation lists (signed by ballotbox server), so that if vote fraud is detected the pertinent client certificates can be revoked. authapi would give the credential to agora-core-view, which in collaboration with agora-elections would create the ballot signed by both parties.
+Votes will be signed by the client with an anoymous credential (a certificate signed by the census authority) and by the ballot-box server (agora-elections). The census authority would then be able to create client credentials/votes revocation lists (signed by ballotbox server), so that if vote fraud is detected the pertinent client certificates can be revoked. authapi would give the credential to agora-core-view, which in collaboration with agora-elections would create the ballot signed by both parties.  
 **Expected results:**  
 * votes signed by the ballotbox server, with external timestamp server signature  
 * votes signed by the client with anonymous credential  
