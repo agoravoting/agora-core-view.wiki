@@ -177,7 +177,20 @@ election-orchestra needs to hard-code one authority/server as the director of th
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view), [agora-verifier](https://github.com/agoravoting/agora-verifier), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results)  
 **Knowledge Prerequisite:** Scala, Javascript, Python  
 **Difficulty** Medium  
-**Mentor:**   Félix Robles  (felrobelv AT gmail DOT com)   
+**Mentor:**   Félix Robles  (felrobelv AT gmail DOT com)    
+
+### Project: vote delegation interface  
+**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation and v2 had vote delegation support.  
+
+At the conceptual/tally level, adding vote delegation support means that for each election there will be two different votings and tallys, [this article explains how it works](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/). Adding vote delegation support is not trivial because it involves modifications in several modules of Agora Voting. **Because the large extent of the work needed to implement vote delegation, this project idea deals exclusively with implementing the web interface changes needed to support vote delegation.** It does not deal with any database changes and it doesn't deal with changes in the tally process (like having to do two tallies) and it does not deal with the work to support verification of that tally process.
+
+[agora-core-view](https://github.com/agoravoting/agora-core-view) would need to be modified to add the interface to delegate into someone, the option for each user to become a delegate themselves (actually, a user could create a number of different delegate profiles), and the option for election admins to allow vote delegation. 
+ 
+**Expected results:**  The option of vote delegation for a given election on Agora Voting v3 interface on agora-core-view
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view)
+**Knowledge Prerequisite:** Javascript, AngularJS, CSS
+**Difficulty**  Medium 
+**Mentors:**  Daniel García (danigm AT agoravoting DOT com)
 
 
 ### Project: Multiple servers as a distributed ballot-box  
@@ -198,20 +211,7 @@ election-orchestra needs to hard-code one authority/server as the director of th
 **Dependencies**  [agora-elections](https://github.com/agoravoting/agora_elections), [agora-core-view](https://github.com/agoravoting/agora-core-view), [election orchestra](https://github.com/agoravoting/election-orchestra), [agora-airgap](https://github.com/agoravoting/agora-airgap), [authapi](https://github.com/agoravoting/authapi), [agora-verifier](https://github.com/agoravoting/agora-verifier)  
 **Knowledge Prerequisite:**  Understanding of public key cryptographic systems, Java, Python, Javascript, C++   
 **Difficulty** Hard  
-**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
-
-### Project: vote delegation support  
-**Brief explanation:**  Agora Voting v3 doesn't have vote delegation support yet, but the secure voting scheme allows vote delegation and v2 had vote delegation support.  
-
-Adding vote delegation support is not trivial because it involves modifications in several modules of Agora Voting. At the conceptual/tally level, adding vote delegation support means that for each election there will be two different votings and tallys, [this article explains how it works](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/). Therefore [election-orchestra](https://github.com/agoravoting/election-orchestra) would need to do two tallys for that election.
-
-Also, [agora-core-view](https://github.com/agoravoting/agora-core-view) would need to be modified to add the interface to delegate into someone, the option for each user to become a delegate themselves (actually, a user could create a number of different delegate profiles), and the option for election admins to allow vote delegation. Moreover, [agora-elections](https://github.com/agoravoting/agora_elections) would need to be modified to accept delegated elections, to create delegated elections in the db and to call election-orchestra for each tally. [agora-results](https://github.com/agoravoting/agora-results) would need to be modified to be able to merge both tallies and produce the final count for the election. [agora-verifier](https://github.com/agoravoting/agora-verifier) would need to be modified to verify that count.  
- 
-**Expected results:**  The option of vote delegation for a given election on Agora Voting v3
-**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [election-orchestra](https://github.com/agoravoting/election-orchestra), [agora-elections](https://github.com/agoravoting/agora_elections), [agora-results](https://github.com/agoravoting/agora-results), [agora-verifier](https://github.com/agoravoting/agora-verifier)
-**Knowledge Prerequisite:** Javascript, Python, Bash, Scala  
-**Difficulty**  Hard (the two mentors would collaborate in the development)  
-**Mentors:**  Daniel García (danigm AT agoravoting DOT com),   Félix Robles  (felrobelv AT gmail DOT com)
+**Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)  
 
 ### Project: use another mixnet  
 **Brief explanation:** [Verificatum](https://github.com/agoravoting/verificatum) is the mixnet implementation that Agora Voting uses, but the open source development of Verificatum has been discontinued by its main developer. The idea would be to replace the use of Verificatum with another existing and maintained mixnet implementation, like [unicrypt](https://github.com/bfh-evg/unicrypt) and [ximix](https://github.com/cwgit/ximix)  
