@@ -55,7 +55,7 @@ Follow the template of other proposals!
 
 # Software  
 
-This is a list of important software modules of Agora Voting.  
+This is a list of the most software modules that compose Agora Voting.  
 
 ### authapi
 
@@ -101,18 +101,16 @@ This software is developed with Python.
 The following list of ideas is ordered from Easy to Hard.
 
 ### Project: nixOS packages
-**Brief explanation:** Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) and creating Nix packages for Agora Voting would allow for deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks while maintaining older versions of the software. It could also be integrated with ansible.  
-**Expected results:** Nix packages of Agora Voting  
-**Dependencies**  [agora-dev-box](https://github.com/agoravoting/agora-dev-box), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)  
-**Knowledge Prerequisite:** packaging systems basics, Linux, Ansible  
+**Brief explanation:** Software deployment can be messy. Different versions of each software module, software upgrades and rollbacks while doing testing and configuration changes make things difficult.   
+
+Nix is a a purely-functional package manager. Using [NixOs](https://nixos.org/) stateless approach for Agora Voting would allow for [deterministic builds and packaging, an easier deployment, atomic upgrades and rollbacks](http://gfxmonk.net/2015/01/03/nixos-and-stateless-deployment.html) while maintaining older versions of the software. It could also be integrated with ansible.  
+
+The idea is to create Nix packages for the election authorities that do the tally using election-orchestra and the main server backend (agora-core-view) and virtual ballot box(agora-elections). The use of the functional stateless approach would allow for an easier deployment of election authorities for any organization that wants to use Agora Voting and deterministic builds that allow to check that the deployment is correct.
+**Expected results:** Nix packages of agora-core-view, agora-elections and election-orchestra, integration of the NixOs with the agora-dev-box project
+**Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view), [agora-elections](https://github.com/agoravoting/agora_elections), [election orchestra](https://github.com/agoravoting/election-orchestra)  
+**Knowledge Prerequisite:** Previous experience use of packaging systems and perhaps creation of packages for a packaging system, and basic knowledge of Linux  
 **Difficulty** Easy  
 **Mentor:**  Félix Robles  (felrobelv AT gmail DOT com)   
-deterministic builds and packaging  
-more complete deployment  
-sentry  
-SIEM integration  
-email server  
-integrated nice backup system 
 
 ### Project: mobile-app  
 **Brief explanation:** The present way of voting with a mobile phone is via a webpage. The javascript code of that webpage could be used to create a mobile phone app.  
