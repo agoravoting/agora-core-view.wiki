@@ -9,7 +9,7 @@ Agora Voting is a project aim to develop an open source voting software that all
 
 tags: agora-voting, security, democracy, electronic voting  
 
-main license: GPLv2  
+main license: AGPLv3  
 
 Main mailing list:  
 
