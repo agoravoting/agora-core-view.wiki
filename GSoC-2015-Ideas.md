@@ -118,14 +118,17 @@ The idea is to create Nix packages for the election authorities that do the tall
 **Dependencies** [agora-core-view](https://github.com/agoravoting/agora-core-view)  
 **Knowledge Prerequisite:** Some knowledge of Javascript and/or previous experience with creating some App for Android or iOs would be advisable
 **Difficulty** Easy  
-**Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
-use current javascript app to put it in a packaged app  
+**Mentor:**  Daniel García (danigm AT agoravoting DOT com) 
 
 ### Project: add more voting systems and authentication methods  
 **Brief explanation:** New voting systems and authentication methods can be added. Possible voting systems: Condorcet voting, STV (Single Transferable Vote), SNTV (Single Non-Transferable Vote), Borda count, Bucklin system, Coombs method, Approval voting. Possible authentication methods: DNI (spanish national electronic identity card), FNMT (spanish government's certificate), multiple at once, etc  
+
+Agora Voting is quite modular now so in order to add a new voting (counting) system or to add a new authentication method you would only to modify one or two projects. The voting system would be added into agora-results, which translates the votes each option received into the results (the seats each option received). To add a new voting system agora-core-view would also need to be modified, but only to add the name of the new voting system to the dropdown list of voting systems for an election. 
+
+To add a new authentication method only authapi needs to be modified. Authapi is designed to be [easy to add new python modules](https://github.com/agoravoting/authapi/blob/master/Development.md) for the new authentication methods.
 **Expected results:**  New voting systems and/or authentication methods added to Agora Voting  
 **Dependencies** [authapi](https://github.com/agoravoting/authapi),[agora-results](https://github.com/agoravoting/agora-results), [agora-core-view](https://github.com/agoravoting/agora-core-view)  
-**Knowledge Prerequisite:** Python, Javascript  
+**Knowledge Prerequisite:** Python would be used for adding new authentication methods (authapi). Adding new voting systems needs the use of Python for agora-results and just a bit of Javascript on agora-core-view    
 **Difficulty** Easy  
 **Mentor:**  Daniel García (danigm AT agoravoting DOT com)  
 
