@@ -164,7 +164,6 @@ election-orchestra needs to hard-code one authority/server as the director of th
 
 ### Project: open hardware (FPGA etc)/software voting machine  
 **Brief explanation:** As of now there are two ways of generating a vote: through the web with a javascript based software and with the command line program Agora Airgap. The idea would be to integrate the Agora Airgap software in an open hardware computer, like an OpenRISC FPGA-based computer, and make a simple graphic interface to vote.   
-- agora audit nada más o cabina de votación?
 **Expected results:** A voting machine using Agora Airgap as a library, a simple graphic interface, and an OpenRISC FPGA-based airgap computer.  
 **Dependencies** [agora-airgap](https://github.com/agoravoting/agora-airgap)  
 **Knowledge Prerequisite:**  C++ language, probably python for the interface, GNU/Linux OS  
@@ -184,9 +183,9 @@ election-orchestra needs to hard-code one authority/server as the director of th
 
 At the conceptual/tally level, adding vote delegation support means that for each election there will be two different votings and tallys, [this article explains how it works](https://blog.agoravoting.org/index.php/2013/01/03/agora-a-virtual-parliament/). Adding vote delegation support is not trivial because it involves modifications in several modules of Agora Voting. **Because the large extent of the work needed to implement vote delegation, this project idea deals exclusively with implementing the web interface changes needed to support vote delegation.** It does not deal with any database changes and it doesn't deal with changes in the tally process (like having to do two tallies) and it does not deal with the work to support verification of that tally process.
 
-[agora-core-view](https://github.com/agoravoting/agora-core-view) would need to be modified to add the interface to delegate into someone, the option for each user to become a delegate themselves (actually, a user could create a number of different delegate profiles), and the option for election admins to allow vote delegation. 
+[agora-core-view](https://github.com/agoravoting/agora-core-view) would need to be modified to add the a view to delegate into someone, another view for the option to become a delegate themselves (a user could create a number of different delegate profiles), and the option for election admins to allow vote delegation. These views are not expected to do any real work, they will work as mock-up interfaces calling void functions.
  
-**Expected results:**  The option of vote delegation for a given election on Agora Voting v3 interface on agora-core-view
+**Expected results:**  The option of vote delegation for a given election on Agora Voting v3 interface on agora-core-view  
 **Dependencies**  [agora-core-view](https://github.com/agoravoting/agora-core-view)
 **Knowledge Prerequisite:** Javascript, AngularJS, CSS
 **Difficulty**  Medium 
